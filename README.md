@@ -1,7 +1,7 @@
 # ucec-stemness
 
 - 목적: TCGA-UCEC에서 종양 stemness 지수(mRNAsi)와 분자아형·생존의 연관성 탐색, 고-stemness 상향 유전자의 단일세포 발현 세포군 확인
-- 상태: 재현성 검증 통과, 원고 최종판 (`reports/manuscript.md`, `manuscript_final.docx`, 보충 표 전체 `Supplementary_Tables_full.xlsx`) 검토 대기
+- 상태: 완료(2026-12). 최종 원고 `reports/manuscript_final.docx`, 보충 표 전체 `reports/Supplementary_Tables_full.xlsx`
 - 실행 환경: 클라우드 작업공간 (Python 3.13 `env/requirements.txt`, R 4.5.3 `env/environment_R.yml`, `env/R_sessionInfo.txt`) → 이 폴더로 동기화
 - 문서: `analysis_plan.md`, `docs/data_candidates_review.md`, `docs/decision_log.md`
 - 실행 방법 (프로젝트 루트에서)
