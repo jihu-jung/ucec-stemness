@@ -1,0 +1,25 @@
+97d806f6a1809753f304689c716519c4  docs/stage3_results.md
+d3b8dd9bbbeea993827a3ebd3b566474  logs/test_stage3.log
+92bb5be7c686087624414cee6aff72c6  src/python/08_proliferation_score.py
+3c1070c530efbd93d7a9b8ceccbf0a74  src/python/09_stage3_survival.py
+52c2cb9fbd83df0e0901ec1f5287309d  src/python/10_stage3_figures.py
+5c0165bb5da7a65c5ff21319b3b3897a  tests/test_stage3.py
+0f738c180ae39063ebb3081517be8d53  results/tables/proliferation_score.csv
+cfe126e208be4a42d518eb627274af55  results/tables/proliferation_score_genes.csv
+826e937513fc54c6eac4c8948ed0980d  results/tables/proliferation_summary.json
+4a388dc7d99ed3f95f355f836e28159c  results/tables/stage3_cox_full_coefficients.csv
+881dd9408bd75a33e2a32fe548147939  results/tables/stage3_cox_results.csv
+a362e75bffceb95c1dd6744b08a0fd19  results/tables/stage3_km_summary.csv
+5216c502750c41422357a935ea372018  results/tables/stage3_linearity_rcs.csv
+eed6fa6f39c467e79b32098e54e6e593  results/tables/stage3_martingale_OS.csv
+68baa22ba123283fd431bb7ab3d494ad  results/tables/stage3_martingale_PFI.csv
+496d5a62913820ed01ee5d8c1773d1a3  results/tables/stage3_ph_tests.csv
+7032538f82145e41282d7f52ab721af0  results/tables/stage3_schoenfeld_mRNAsi_OS.csv
+344d7524e552d1e01e7eb7ccaef7cc16  results/tables/stage3_schoenfeld_mRNAsi_PFI.csv
+0ece38f2b8c91c930e72abdfb97537a9  results/tables/stage3_summary.json
+8bfbd92630334d66e1ec55e906f3f42f  results/figures/fig_forest_mRNAsi_models.pdf
+d450da0f3017296928fa083ab2248f2d  results/figures/fig_km_stemness_PFI_OS.pdf
+b38729a19a11c15273914342273cc6c1  results/figures/supp_km_subtype_PFI_OS.pdf
+546151ff8997f2f6f445a8b9ce37142a  results/figures/supp_survival_diagnostics.pdf
+# 확인 (2026-12-02): 바이트 md5 23/23 일치. PNG 4개는 픽셀 md5로 확인 — 클라우드와 모두 일치
+#   fig_forest e1235ef3a937f6e6e2db8b2d23a228cb / fig_km a2fa3ac0a519ecc96547a83d8a32ed5f / supp_km_subtype c84726b774492fa56fdeaf47ef9be45a / supp_diag a9907f93d3d08d11f24204db29f60882

@@ -1,0 +1,3 @@
+PASS test_one_primary_sample_per_patient
+PASS test_expression_is_normalized_not_counts
+PASS test_scrna_endometrial_only_and_counts

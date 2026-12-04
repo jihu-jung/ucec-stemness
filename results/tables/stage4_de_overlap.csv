@@ -1,0 +1,3 @@
+comparison,up_main,up_other,up_shared,down_main,down_other,down_shared,sig_only_in_main,sig_only_in_other,opposite_direction
+main vs unadjusted,4,108,4,639,912,567,72,449,0
+main vs continuous,4,110,3,639,1270,619,21,758,0

@@ -1,0 +1,23 @@
+{"up_all50": {"n_list": 50, "n_mapped": 49, "n_used": 49, "dropped_not_mapped": ["EPR1"], "dropped_low_detection": []}, "up_nonprolif25": {"n_list": 25, "n_mapped": 24, "n_used": 24, "dropped_not_mapped": ["EPR1"], "dropped_low_detection": []}, "down_cilium": {"n_list": 64, "n_mapped": 64, "n_used": 64, "dropped_not_mapped": [], "dropped_low_detection": []}, "down_stroma_wnt": {"n_list": 94, "n_mapped": 94, "n_used": 94, "dropped_not_mapped": [], "dropped_low_detection": []}, "down_vascular": {"n_list": 40, "n_mapped": 40, "n_used": 40, "dropped_not_mapped": [], "dropped_low_detection": []}, "down_immune": {"n_list": 28, "n_mapped": 28, "n_used": 28, "dropped_not_mapped": [], "dropped_low_detection": []}, "cellcycle_S": {"n_list": 43, "n_used": 43, "missing": []}, "cellcycle_G2M": {"n_list": 54, "n_used": 54, "missing": []}}
+                        up_all50  up_nonprolif25  up_nonprolif25_G1only  down_cilium  down_stroma_wnt  down_vascular  down_immune  S_score  G2M_score
+cell_type                                                                                                                                            
+Epithelial                -0.003          -0.006                 -0.009       -0.052           -0.079         -0.135        0.087   -0.071     -0.061
+Ciliated epithelial       -0.018          -0.014                 -0.011        0.399           -0.120         -0.165        0.037   -0.103     -0.070
+Fibroblast/stromal        -0.010          -0.009                 -0.007       -0.032            0.129          0.005        0.075   -0.061     -0.103
+Smooth muscle/pericyte    -0.005          -0.003                 -0.003       -0.036            0.072         -0.015        0.025   -0.059     -0.073
+Endothelial               -0.012          -0.011                 -0.009       -0.061           -0.043         -0.033       -0.059   -0.076     -0.107
+T/NK                      -0.006          -0.007                 -0.006       -0.044           -0.084         -0.111        0.007   -0.026     -0.023
+Myeloid                   -0.006          -0.007                 -0.007       -0.054           -0.098         -0.128       -0.033   -0.055     -0.049
+B/plasma                  -0.008          -0.006                 -0.006       -0.034           -0.075         -0.092       -0.061   -0.035     -0.043
+Mast                      -0.011          -0.009                 -0.009       -0.050           -0.030         -0.103       -0.059   -0.066     -0.072
+phase                     G1   G2M     S
+cell_type                               
+Epithelial              0.90  0.06  0.04
+Ciliated epithelial     0.93  0.06  0.01
+Fibroblast/stromal      0.92  0.01  0.07
+Smooth muscle/pericyte  0.85  0.07  0.09
+Endothelial             0.96  0.01  0.03
+T/NK                    0.51  0.24  0.25
+Myeloid                 0.84  0.09  0.07
+B/plasma                0.69  0.10  0.21
+Mast                    0.84  0.06  0.11

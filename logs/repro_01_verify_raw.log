@@ -1,0 +1,95 @@
+{
+ "n_patient_rows": 529,
+ "n_sample_rows": 529,
+ "patient_id_unique": true,
+ "sample_id_unique": true,
+ "samples_per_patient_max": 1,
+ "sample_id_pattern_ok": true,
+ "sample_id_prefix_matches_patient": true,
+ "barcode_sample_type_codes": {
+  "01": 529
+ },
+ "SAMPLE_TYPE_values": {
+  "Primary": 529
+ },
+ "patients_without_sample": 0,
+ "samples_without_patient": 0,
+ "expr_n_genes_rows": 20531,
+ "expr_n_samples": 527,
+ "expr_min": -0.977943816052931,
+ "expr_max": 2140613.16352655,
+ "expr_median": 273.743,
+ "expr_n_NaN": 1070496,
+ "expr_n_negative": 175544,
+ "expr_frac_noninteger": 0.943087743058736,
+ "expr_dup_hugo": 19,
+ "expr_missing_hugo": 13,
+ "expr_samples_in_clinical": 527,
+ "clinical_samples_without_expr": [
+  "TCGA-AP-A0LQ-01",
+  "TCGA-EY-A1GJ-01"
+ ],
+ "expr_sample_ids_unique": true,
+ "scrna": {
+  "GSM5276933_3533EL": {
+   "mtx_header": "%%MatrixMarket matrix coordinate integer general",
+   "genes": 33538,
+   "cells": 5697,
+   "nnz": 12237585,
+   "barcodes_lines": 5697,
+   "features_lines": 33538,
+   "feature_types": {
+    "Gene Expression": 33538
+   },
+   "first20k_values_integer": true
+  },
+  "GSM5276934_3571DL": {
+   "mtx_header": "%%MatrixMarket matrix coordinate integer general",
+   "genes": 33538,
+   "cells": 7963,
+   "nnz": 16505073,
+   "barcodes_lines": 7963,
+   "features_lines": 33538,
+   "feature_types": {
+    "Gene Expression": 33538
+   },
+   "first20k_values_integer": true
+  },
+  "GSM5276935_36186L": {
+   "mtx_header": "%%MatrixMarket matrix coordinate integer general",
+   "genes": 33538,
+   "cells": 6054,
+   "nnz": 17852173,
+   "barcodes_lines": 6054,
+   "features_lines": 33538,
+   "feature_types": {
+    "Gene Expression": 33538
+   },
+   "first20k_values_integer": true
+  },
+  "GSM5276936_36639L": {
+   "mtx_header": "%%MatrixMarket matrix coordinate integer general",
+   "genes": 33538,
+   "cells": 8110,
+   "nnz": 16442441,
+   "barcodes_lines": 8110,
+   "features_lines": 33538,
+   "feature_types": {
+    "Gene Expression": 33538
+   },
+   "first20k_values_integer": true
+  },
+  "GSM5276937_366C5L": {
+   "mtx_header": "%%MatrixMarket matrix coordinate integer general",
+   "genes": 33538,
+   "cells": 8403,
+   "nnz": 15114199,
+   "barcodes_lines": 8403,
+   "features_lines": 33538,
+   "feature_types": {
+    "Gene Expression": 33538
+   },
+   "first20k_values_integer": true
+  }
+ }
+}

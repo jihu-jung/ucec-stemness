@@ -1,0 +1,14 @@
+covariate,value,n_main,n_events_PFI_survival
+SUBTYPE,UCEC_CN_HIGH,163,65
+SUBTYPE,UCEC_MSI,148,25
+SUBTYPE,UCEC_CN_LOW,147,20
+SUBTYPE,UCEC_POLE,49,3
+SUBTYPE,<NaN>,20,6
+stage,<NaN>,527,119
+grade,G3,301,86
+grade,G2,118,19
+grade,G1,97,9
+grade,High Grade,11,5
+histology,Uterine Endometrioid Carcinoma,397,71
+histology,Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma,109,40
+histology,Uterine Mixed Endometrial Carcinoma,21,8

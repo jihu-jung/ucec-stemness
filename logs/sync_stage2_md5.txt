@@ -1,0 +1,35 @@
+4784f4171685fbc2e1083ff6c68e66c9  data/genesets/h.all.v7.5.1.symbols.from_msigdbr.gmt
+6a0be9157f869e494e392c6ca4d6ba8c  data/genesets/hallmark_msigdb_v7.5.1_long.csv
+8c20196df2d9d731936d7c58dacc8802  data/raw/genesets/download_time_utc.txt
+043d9366f8bc1b932154fad530eb5c96  data/raw/genesets/r-msigdbr-7.5.1-r42hc72bb7e_1.tar.bz2
+937244947cd580e477a088bcd5e4c118  docs/stage2_results.md
+a5ca20db3446e0f2d7aaa2bbac4098a6  env/R_sessionInfo.txt
+b7cdf385879de44b3378fa0e49c605b9  env/environment_R.yml
+2c207326588217a4fe5e0cc86180beb7  env/pip_freeze_full.txt
+ac72583fd814708c95f5f9f1d8be5cfd  env/requirements.txt
+dbbaf0831ea21857e2dc6731c08d0352  logs/test_stage2.log
+f58ea90dddc7bd6df2c5b91866b72eb8  results/figures/fig_rq1_mrnasi_by_subtype.pdf
+b5635acbf734ad3eacd47e3b7739cb6e  results/figures/fig_rq1_mrnasi_by_subtype.png
+13f1aac2e9b340ebd0da7e278cac97ac  results/figures/qc_rq1_distribution_by_subtype.png
+2ae3a2da27d3b07509f749c088ffcf21  results/figures/supp_mrnasi_vs_purity.pdf
+8e6a92e831727ce2f6f4525a8b5d9715  results/figures/supp_mrnasi_vs_purity.png
+b044c6eba87e05a6202f678ec210c02c  results/tables/analysis_dataset.csv
+d850f22d8f331a158adc5202798dc39d  results/tables/cohort_membership.csv
+6c70770bbba4cea06e9873c43dcdef55  results/tables/cohort_summary.json
+81dd5ba4c9f3fa4dfdb2cbafe4aab146  results/tables/rq1_descriptives_by_subtype_main.csv
+5583eaca18427d675aa074177e220cc4  results/tables/rq1_descriptives_by_subtype_sensitivity_incl_neoadjuvant.csv
+a7786a14af65929426e486b91d81abbb  results/tables/rq1_pairwise_main.csv
+776c6fecdfe33f8c9e72a47e2308f37d  results/tables/rq1_pairwise_sensitivity_incl_neoadjuvant.csv
+66ca7bcfccde5f78c36703fa2fdaa314  results/tables/rq1_purity_adjusted_ols.csv
+ebaa2b961099f0da25e1d72042631a84  results/tables/rq1_purity_spearman_by_subtype.csv
+28b528b2739ce17c22006319d64bcd59  results/tables/sample_flow.csv
+08426d4c5ad78a711158190ee26ab695  results/tables/stage2_summary.json
+028c9561ce7c081ea99f804f25fd821b  results/tables/table1_by_stemness_group.csv
+9cd8dd1d0fa93e7facabec61238cc196  src/R/00_extract_hallmark_msigdb751.R
+01543616bea8499c249741836583fa2c  src/python/05_define_cohort.py
+89e5e69c8b736e2cd3f9281fcf35e74e  src/python/06_stage2_descriptives_rq1.py
+fc0ada4380c38ef08cbc7f4dd05ba234  src/python/07_stage2_figures.py
+81c2521dea08198e6ea7cb091fddcb7f  tests/test_stage2.py
+# 확인 결과 (2026-12-02): 29/32 바이트 일치. PNG 3개는 바이트 md5 불일치이나 픽셀 데이터 md5(PIL tobytes) 3개 모두 일치
+#   fig_rq1 99f199fb0703b9b36cb35c0e8d0acb0f / supp_purity 94fceb21c29e348f4da51fa025d5ea67 / qc d33d8d25323ca18fdcbcf86e70066542
+#   → 전송 과정의 PNG 재압축으로 판단, 그림 내용 동일

@@ -1,0 +1,38 @@
+{
+ "stemness_median_main": 0.393967218132017,
+ "stemness_mean_main": 0.3951051461701868,
+ "stemness_sd_main": 0.0895668484442665,
+ "n_ties_at_median": 0,
+ "n_by_group_main": {
+  "High": 263,
+  "Low": 263
+ },
+ "n": {
+  "main": 526,
+  "survival": 524,
+  "survival_multivariable_A": 502,
+  "purity_adjusted": 513,
+  "purity_adjusted_survival": 511,
+  "purity_adjusted_survival_multivariable_A": 497,
+  "sensitivity_incl_neoadjuvant": 527
+ },
+ "events": {
+  "PFI_survival": 119,
+  "OS_survival": 87,
+  "PFI_multivariable_A": 113,
+  "OS_multivariable_A": 82,
+  "PFI_purity_survival": 116,
+  "PFI_purity_multivariable_A": 113
+ },
+ "EPV_multivariable_A": {
+  "df": 9,
+  "PFI": 12.6,
+  "OS": 9.1
+ },
+ "neoadjuvant_patient": [
+  "TCGA-B5-A0JN-01"
+ ],
+ "neoadjuvant_patient_stemness_group": [
+  "High"
+ ]
+}

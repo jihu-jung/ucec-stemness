@@ -1,0 +1,139 @@
+id,written_in_manuscript,source,from_results,in_manuscript,matches_results,verdict
+n_all,표본 529개,sample_flow.csv,표본 529개,True,True,일치
+n_main,526명을 주 분석,cohort_summary.json,526명을 주 분석,True,True,일치
+n_hi_lo,(각 263명),cohort_summary.json,(각 263명),True,True,일치
+median_cut,중앙값(0.394),cohort_summary.json,중앙값(0.394),True,True,일치
+n_surv,"524명(PFI 사건 119, OS 사건 87)",cohort_summary.json,"524명(PFI 사건 119, OS 사건 87)",True,True,일치
+n_mv,"502명(PFI 사건 113, OS 사건 82)",cohort_summary.json,"502명(PFI 사건 113, OS 사건 82)",True,True,일치
+n_rq1,506명을 사용,stage2_summary.json,506명을 사용,True,True,일치
+n_purity,"(주 분석 513명, 생존 511명, 다변량 497명)",cohort_summary.json,"(주 분석 513명, 생존 511명, 다변량 497명)",True,True,일치
+mv_excl,분자아형 결측 20명과 나이 결측 2명,analysis_dataset.csv,분자아형 결측 20명과 나이 결측 2명,True,True,일치
+epv,사건/모수 12.6,cohort_summary.json,사건/모수 12.6,True,True,일치
+epv_os,사건/모수가 9.1,cohort_summary.json,사건/모수가 9.1,True,True,일치
+t1_rnass,0.394(IQR 0.336–0.456),table1_smd.csv,0.394(IQR 0.336–0.456),True,True,일치
+t1_g3,"(75.3% 대 38.8%, SMD 0.79)",table1_smd.csv,"(75.3% 대 38.8%, SMD 0.79)",True,True,일치
+t1_cnlow,"(12.6% 대 45.5%, SMD −0.77)",table1_smd.csv,"(12.6% 대 45.5%, SMD −0.77)",True,True,일치
+t1_cnhigh,"(45.5% 대 18.6%, SMD 0.60)",table1_smd.csv,"(45.5% 대 18.6%, SMD 0.60)",True,True,일치
+t1_serous,"(27.8% 대 13.3%, SMD 0.36)",table1_smd.csv,"(27.8% 대 13.3%, SMD 0.36)",True,True,일치
+t1_purity,종양 순도(SMD 0.43),table1_smd.csv,종양 순도(SMD 0.43),True,True,일치
+t1_age,나이(SMD 0.28),table1_smd.csv,나이(SMD 0.28),True,True,일치
+t1_stage,최대 |SMD| 0.26,table1_smd.csv,최대 |SMD| 0.26,True,True,일치
+kw,"H = 112.9, df = 3, p = 2.6×10⁻²⁴, ε² = 0.22",stage2_summary.json,"H = 112.9, df = 3, p = 2.6×10⁻²⁴, ε² = 0.22",True,True,일치
+med_sub,"CN-low 0.333, MSI 0.392, CN-high 0.432, POLE 0.434",rq1_descriptives_by_subtype_main.csv,"CN-low 0.333, MSI 0.392, CN-high 0.432, POLE 0.434",True,True,일치
+dunn_cn,0.099(95% CI 0.075–0.123) 높았고(Dunn BH p = 6.0×10⁻²³),rq1_pairwise_main.csv,0.099(95% CI 0.075–0.123) 높았고(Dunn BH p = 6.0×10⁻²³),True,True,일치
+dunn_pole,(BH p = 0.91),rq1_pairwise_main.csv,(BH p = 0.91),True,True,일치
+sd,표준편차(0.090),cohort_summary.json,표준편차(0.090),True,True,일치
+rho_pur,"(ρ = 0.25, n = 513)",stage2_summary.json,"(ρ = 0.25, n = 513)",True,True,일치
+wald,Wald F 129.8 → 129.4,stage2_summary.json,Wald F 129.8 → 129.4,True,True,일치
+km_p,PFI(log-rank p = 0.064)와 OS(p = 0.057),stage3_km_summary.csv,PFI(log-rank p = 0.064)와 OS(p = 0.057),True,True,일치
+km_ev,"70/262, 저 stemness군은 49/262",stage3_km_summary.csv,"70/262, 저 stemness군은 49/262",True,True,일치
+pfi_uni,"PFI HR은 1.36(95% CI 1.13–1.64, p = 0.0013)",stage3_cox_results.csv,"PFI HR은 1.36(95% CI 1.13–1.64, p = 0.0013)",True,True,일치
+pfi_uni_same,1.36(1.12–1.65),stage3_cox_results.csv,1.36(1.12–1.65),True,True,일치
+pfi_mv,"1.15(0.92–1.43, p = 0.21)",stage3_cox_results.csv,"1.15(0.92–1.43, p = 0.21)",True,True,일치
+stage3,"III기(HR 2.31, 1.48–3.60)",stage3_cox_full_coefficients.csv,"III기(HR 2.31, 1.48–3.60)",True,True,일치
+stage4,"IV기(4.89, 2.71–8.81)",stage3_cox_full_coefficients.csv,"IV기(4.89, 2.71–8.81)",True,True,일치
+age,나이 10세당 0.81(0.66–1.00),stage3_cox_full_coefficients.csv,나이 10세당 0.81(0.66–1.00),True,True,일치
+grade,등급 G3·고등급 1.27(0.73–2.22),stage3_cox_full_coefficients.csv,등급 G3·고등급 1.27(0.73–2.22),True,True,일치
+cnh,CN-high(CN-low 대비) 1.97(0.98–3.94),stage3_cox_full_coefficients.csv,CN-high(CN-low 대비) 1.97(0.98–3.94),True,True,일치
+lin,비선형항 p = 0.91,stage3_linearity_rcs.csv,비선형항 p = 0.91,True,True,일치
+ph,Schoenfeld p = 0.85,stage3_ph_tests.csv,Schoenfeld p = 0.85,True,True,일치
+km60,"POLE 0.92, CN-low 0.80, MSI 0.77, CN-high 0.47",stage3_km_summary.csv,"POLE 0.92, CN-low 0.80, MSI 0.77, CN-high 0.47",True,True,일치
+sens_Sa_strat_subtype,아형 층화 1.15(0.92–1.43),stage3_cox_results.csv,아형 층화 1.15(0.92–1.43),True,True,일치
+sens_Sb2_purity_multivariable,순도 추가 1.04(0.82–1.31),stage3_cox_results.csv,순도 추가 1.04(0.82–1.31),True,True,일치
+sens_Sc_prolif_multivariable,증식 점수 추가 1.11(0.85–1.44),stage3_cox_results.csv,증식 점수 추가 1.11(0.85–1.44),True,True,일치
+sens_Sd_histology,조직형 추가 1.15(0.92–1.43),stage3_cox_results.csv,조직형 추가 1.15(0.92–1.43),True,True,일치
+sens_Se2_incl_neoadj_multivariable,신보조요법 환자 포함 1.14(0.91–1.42),stage3_cox_results.csv,신보조요법 환자 포함 1.14(0.91–1.42),True,True,일치
+sens_range,보정 HR은 1.04–1.15,stage3_cox_results.csv,보정 HR은 1.04–1.15,True,True,일치
+x1,아형만 보정하면 HR 1.22(0.99–1.52),stage3_cox_results.csv,아형만 보정하면 HR 1.22(0.99–1.52),True,True,일치
+x2,임상 공변량만 보정하면 1.11(0.90–1.37),stage3_cox_results.csv,임상 공변량만 보정하면 1.11(0.90–1.37),True,True,일치
+x3,"MSI 1.30(0.83–2.01), CN-low 1.24(0.72–2.11), CN-high 1.19(0.90–1.57)",stage3_cox_results.csv,"MSI 1.30(0.83–2.01), CN-low 1.24(0.72–2.11), CN-high 1.19(0.90–1.57)",True,True,일치
+pole_ev,사건이 3건,stage3_cox_results.csv,사건이 3건,True,True,일치
+inter,상호작용은 확인되지 않았다(우도비 p = 0.60),stage3_summary.json,상호작용은 확인되지 않았다(우도비 p = 0.60),True,True,일치
+os,"1.25(1.00–1.56, p = 0.047)였으나 다변량 HR은 0.96(0.74–1.26)",stage3_cox_results.csv,"1.25(1.00–1.56, p = 0.047)였으나 다변량 HR은 0.96(0.74–1.26)",True,True,일치
+genes,"17,497개 중 16,775개",stage4_summary.json,"17,497개 중 16,775개",True,True,일치
+nan_rows,"결측값이 있는 행(3,017행), 완전히 중복된 행(4행)",stage4_summary.json,"결측값이 있는 행(3,017행), 완전히 중복된 행(4행)",True,True,일치
+neg,"(168,626개 원소)",stage4_summary.json,"(168,626개 원소)",True,True,일치
+de_main,"9,042개가 FDR < 0.05",stage4_de_counts.csv,"9,042개가 FDR < 0.05",True,True,일치
+de_updown,"상향 4개(*TNNT1*, *CBS*, *ACTL8*, *UCHL1*), 하향 639개",stage4_de_counts.csv,"상향 4개(*TNNT1*, *CBS*, *ACTL8*, *UCHL1*), 하향 639개",True,True,일치
+de_unadj,"상향 108개, 하향 912개",stage4_de_counts.csv,"상향 108개, 하향 912개",True,True,일치
+de_r,log2FC 상관은 0.94,stage4_summary.json,log2FC 상관은 0.94,True,True,일치
+de_shared,하향 639개 중 567개가 두 모형에 공통,stage4_de_overlap.csv,하향 639개 중 567개가 두 모형에 공통,True,True,일치
+de_cont,"상향 110개, 하향 1,270개",stage4_de_counts.csv,"상향 110개, 하향 1,270개",True,True,일치
+gsea_n,35개가 FDR < 0.05,stage4_gsea_hallmark.csv,35개가 FDR < 0.05,True,True,일치
+nes_E2F_TARGETS,E2F_TARGETS(NES 4.51),stage4_gsea_hallmark.csv,E2F_TARGETS(NES 4.51),True,True,일치
+nes_MYC_TARGETS_V1,MYC_TARGETS_V1(4.50),stage4_gsea_hallmark.csv,MYC_TARGETS_V1(4.50),True,True,일치
+nes_G2M_CHECKPOINT,G2M_CHECKPOINT(4.14),stage4_gsea_hallmark.csv,G2M_CHECKPOINT(4.14),True,True,일치
+nes_OXIDATIVE_PHOSPHORYLATION,OXIDATIVE_PHOSPHORYLATION(3.76),stage4_gsea_hallmark.csv,OXIDATIVE_PHOSPHORYLATION(3.76),True,True,일치
+nes_EPITHELIAL_MESENCHYMAL_TRANSITION,EPITHELIAL_MESENCHYMAL_TRANSITION(−2.85),stage4_gsea_hallmark.csv,EPITHELIAL_MESENCHYMAL_TRANSITION(−2.85),True,True,일치
+nes_UV_RESPONSE_DN,UV_RESPONSE_DN(−2.36),stage4_gsea_hallmark.csv,UV_RESPONSE_DN(−2.36),True,True,일치
+nes_MYOGENESIS,MYOGENESIS(−2.33),stage4_gsea_hallmark.csv,MYOGENESIS(−2.33),True,True,일치
+nes_ANGIOGENESIS,ANGIOGENESIS(−2.25),stage4_gsea_hallmark.csv,ANGIOGENESIS(−2.25),True,True,일치
+rho_prolif,ρ = 0.68,proliferation_summary.json,ρ = 0.68,True,True,일치
+prolif_n,327개 유전자,proliferation_summary.json,327개 유전자,True,True,일치
+pur_n,순도를 추가한 모형(n = 501),stage5prep_summary.json,순도를 추가한 모형(n = 501),True,True,일치
+pur_r,전체 유전자의 log2FC 상관은 0.98,stage5prep_summary.json,전체 유전자의 log2FC 상관은 0.98,True,True,일치
+pur_keep,639개 중 502개가 순도 보정 후에도,stage5prep_summary.json,639개 중 502개가 순도 보정 후에도,True,True,일치
+pur_lost,나머지 137개도 모두,stage5prep_summary.json,나머지 137개도 모두,True,True,일치
+pur_cat,"섬모 94%(60/64), 면역 86%(24/28), 기질·Wnt 73%(69/94), 혈관 65%(26/40)",stage5prep_summary.json,"섬모 94%(60/64), 면역 86%(24/28), 기질·Wnt 73%(69/94), 혈관 65%(26/40)",True,True,일치
+cdhr4,*CDHR4*의 log2FC는 −2.23에서 −2.26,stage5prep_named_down_genes_purity.csv,*CDHR4*의 log2FC는 −2.23에서 −2.26,True,True,일치
+sfrp4,*SFRP4*는 −2.25에서 −1.83,stage5prep_named_down_genes_purity.csv,*SFRP4*는 −2.25에서 −1.83,True,True,일치
+sig_cand,110개 중 log2FC 상위 50개,stage5prep_summary.json,110개 중 log2FC 상위 50개,True,True,일치
+sig_np,제외한 25개,stage5prep_summary.json,제외한 25개,True,True,일치
+sig_max,최대 0.77,stage5prep_summary.json,최대 0.77,True,True,일치
+unclass,639개 중 413개가 미분류,signature_down_all_classified.csv,639개 중 413개가 미분류,True,True,일치
+sc_flow,"36,227개 바코드 중 표본별 QC 후 33,077개, doublet 542개(표본별 1.0–2.3%)를 제거한 뒤 32,535개 세포와 27,247개 유전자","stage5_qc_filter_steps.csv, stage5_qc_summary.json","36,227개 바코드 중 표본별 QC 후 33,077개, doublet 542개(표본별 1.0–2.3%)를 제거한 뒤 32,535개 세포와 27,247개 유전자",True,True,일치
+sc_mt,표본별 상한 12.4–21.9%,stage5_qc_filter_steps.csv,표본별 상한 12.4–21.9%,True,True,일치
+sc_thr,"(0.255, 0.263)",stage5_qc_filter_steps.csv,"(0.255, 0.263)",True,True,일치
+sc_thr_fail,0.55–0.60,stage5_qc_filter_steps.csv,0.55–0.60,True,True,일치
+harm,"0.51에서 0.82로 올랐고, 한 환자가 90% 이상인 군집은 21개 중 6개에서 16개 중 1개",stage5_integration_summary.json,"0.51에서 0.82로 올랐고, 한 환자가 90% 이상인 군집은 21개 중 6개에서 16개 중 1개",True,True,일치
+n_clu,해상도 1.0의 21개 군집,stage5_cluster_annotation.csv,해상도 1.0의 21개 군집,True,True,일치
+comp_ep,"상피 비율은 5.6–47.8%, 섬모 상피 비율은 0.4–19.0%",stage5_celltype_composition_by_patient.csv,"상피 비율은 5.6–47.8%, 섬모 상피 비율은 0.4–19.0%",True,True,일치
+c17,143개 세포의 작은 기질 군집,stage5_cluster_annotation.csv,143개 세포의 작은 기질 군집,True,True,일치
+up_range,환자 평균의 중앙값 −0.018 ~ −0.003,stage5_scores_celltype_summary_over_patients.csv,환자 평균의 중앙값 −0.018 ~ −0.003,True,True,일치
+c20,분열 상피 군집(347세포)에 몰려 있었다(군집 평균 0.21),stage5_cell_scores.csv.gz,분열 상피 군집(347세포)에 몰려 있었다(군집 평균 0.21),True,True,일치
+ep_g1,G1 세포에서 −0.012 ~ −0.006,stage5_epithelial_scores_by_phase_patient.csv,G1 세포에서 −0.012 ~ −0.006,True,True,일치
+ep_sg,"4명(P1, P3, P4, P5)이 0.079–0.129, 1명(P2)이 −0.002",stage5_epithelial_scores_by_phase_patient.csv,"4명(P1, P3, P4, P5)이 0.079–0.129, 1명(P2)이 −0.002",True,True,일치
+ep_np,S/G2M 상피에서 0.032–0.058로 높았고(P2 −0.0105),stage5_epithelial_scores_by_phase_patient.csv,S/G2M 상피에서 0.032–0.058로 높았고(P2 −0.0105),True,True,일치
+g1only,상피의 환자 평균이 −0.010–0.000,stage5_scores_celltype_summary_over_patients.csv,상피의 환자 평균이 −0.010–0.000,True,True,일치
+cil,"중앙값 0.40, 범위 0.32–0.53",stage5_scores_celltype_summary_over_patients.csv,"중앙값 0.40, 범위 0.32–0.53",True,True,일치
+str_f,"섬유모세포/기질(0.13, 0.03–0.22)",stage5_scores_celltype_summary_over_patients.csv,"섬유모세포/기질(0.13, 0.03–0.22)",True,True,일치
+str_s,"평활근/혈관주위세포(0.07, 0.03–0.16)",stage5_scores_celltype_summary_over_patients.csv,"평활근/혈관주위세포(0.07, 0.03–0.16)",True,True,일치
+imm,상피(0.09)와 섬유모세포(0.08),stage5_scores_celltype_summary_over_patients.csv,상피(0.09)와 섬유모세포(0.08),True,True,일치
+tnk,T/NK 세포의 48%가 S/G2M,stage5_cellcycle_phase_by_patient_celltype.csv,T/NK 세포의 48%가 S/G2M,True,True,일치
+tnk_mk,MKI67 검출은 1% 이하,stage5_cluster_marker_frac_r1.csv,MKI67 검출은 1% 이하,True,True,일치
+det_cyc,분열 상피에서만 22–61%,stage5_up_signature_gene_detection_by_celltype.csv,분열 상피에서만 22–61%,True,True,일치
+det_low,검출 비율이 8% 이하,stage5_up_signature_gene_detection_by_celltype.csv,검출 비율이 8% 이하,True,True,일치
+hi_cnh,45.5%(아형이 알려진 대상자 기준),table1_smd.csv,45.5%(아형이 알려진 대상자 기준),True,True,일치
+sig_used,49개 유전자 사용,stage5_module_score_settings.json,49개 유전자 사용,True,True,일치
+sig_used_np,24개 사용,stage5_module_score_settings.json,24개 사용,True,True,일치
+T2_M1_univariable,| 단변량 | 사전 | 524 (119) | 1.36 (1.13–1.64) | 524 (87) | 1.25 (1.00–1.56) |,stage3_cox_results.csv,| 단변량 | 사전 | 524 (119) | 1.36 (1.13–1.64) | 524 (87) | 1.25 (1.00–1.56) |,True,True,일치
+T2_M2_multivariable_A,"| 다변량 (나이, 병기, 등급, 아형) | 사전, 주 모형 | 502 (113) | 1.15 (0.92–1.43) | 502 (82) | 0.96 (0.74–1.26) |",stage3_cox_results.csv,"| 다변량 (나이, 병기, 등급, 아형) | 사전, 주 모형 | 502 (113) | 1.15 (0.92–1.43) | 502 (82) | 0.96 (0.74–1.26) |",True,True,일치
+T2_Sa_strat_subtype,| a 아형 층화 | 사전 | 502 (113) | 1.15 (0.92–1.43) | 502 (82) | 0.96 (0.74–1.25) |,stage3_cox_results.csv,| a 아형 층화 | 사전 | 502 (113) | 1.15 (0.92–1.43) | 502 (82) | 0.96 (0.74–1.25) |,True,True,일치
+T2_Sb2_purity_multivariable,| b + 종양 순도 | 사전 | 497 (113) | 1.04 (0.82–1.31) | 497 (81) | 0.88 (0.67–1.16) |,stage3_cox_results.csv,| b + 종양 순도 | 사전 | 497 (113) | 1.04 (0.82–1.31) | 497 (81) | 0.88 (0.67–1.16) |,True,True,일치
+T2_Sc_prolif_multivariable,| c + 증식 점수 | 사전 | 502 (113) | 1.11 (0.85–1.44) | 502 (82) | 0.92 (0.68–1.26) |,stage3_cox_results.csv,| c + 증식 점수 | 사전 | 502 (113) | 1.11 (0.85–1.44) | 502 (82) | 0.92 (0.68–1.26) |,True,True,일치
+T2_Sd_histology,| d + 조직형 | 사전 | 502 (113) | 1.15 (0.92–1.43) | 502 (82) | 0.96 (0.74–1.25) |,stage3_cox_results.csv,| d + 조직형 | 사전 | 502 (113) | 1.15 (0.92–1.43) | 502 (82) | 0.96 (0.74–1.25) |,True,True,일치
+T2_Se2_incl_neoadj_multivariable,| e 신보조요법 환자 포함 | 사전 | 503 (113) | 1.14 (0.91–1.42) | 503 (82) | 0.94 (0.73–1.23) |,stage3_cox_results.csv,| e 신보조요법 환자 포함 | 사전 | 503 (113) | 1.14 (0.91–1.42) | 503 (82) | 0.94 (0.73–1.23) |,True,True,일치
+T2_X1_subtype_only,| 아형만 보정 | 사후 | 502 (113) | 1.22 (0.99–1.52) | 502 (82) | 1.07 (0.83–1.38) |,stage3_cox_results.csv,| 아형만 보정 | 사후 | 502 (113) | 1.22 (0.99–1.52) | 502 (82) | 1.07 (0.83–1.38) |,True,True,일치
+T2_X2_clinical_no_subtype,| 임상 공변량만 (아형 제외) | 사후 | 502 (113) | 1.11 (0.90–1.37) | 502 (82) | 0.91 (0.71–1.17) |,stage3_cox_results.csv,| 임상 공변량만 (아형 제외) | 사후 | 502 (113) | 1.11 (0.90–1.37) | 502 (82) | 0.91 (0.71–1.17) |,True,True,일치
+T1_Molecular subtype_POLE,| 분자아형 | POLE | 49 (9.7%) | 16 (6.3%) | 33 (13.0%) | 0.23 |,table1_smd.csv,| 분자아형 | POLE | 49 (9.7%) | 16 (6.3%) | 33 (13.0%) | 0.23 |,True,True,일치
+T1_Molecular subtype_MSI,| | MSI | 148 (29.2%) | 75 (29.6%) | 73 (28.9%) | −0.02 |,table1_smd.csv,| | MSI | 148 (29.2%) | 75 (29.6%) | 73 (28.9%) | −0.02 |,True,True,일치
+T1_Molecular subtype_CN_LOW,| | CN-low | 147 (29.1%) | 115 (45.5%) | 32 (12.6%) | −0.77 |,table1_smd.csv,| | CN-low | 147 (29.1%) | 115 (45.5%) | 32 (12.6%) | −0.77 |,True,True,일치
+T1_Molecular subtype_CN_HIGH,| | CN-high | 162 (32.0%) | 47 (18.6%) | 115 (45.5%) | 0.60 |,table1_smd.csv,| | CN-high | 162 (32.0%) | 47 (18.6%) | 115 (45.5%) | 0.60 |,True,True,일치
+T1_Histology_Endometrioid,| 조직형 | Endometrioid | 397 (75.5%) | 221 (84.0%) | 176 (66.9%) | −0.41 |,table1_smd.csv,| 조직형 | Endometrioid | 397 (75.5%) | 221 (84.0%) | 176 (66.9%) | −0.41 |,True,True,일치
+T1_Histology_Serous,| | Serous | 108 (20.5%) | 35 (13.3%) | 73 (27.8%) | 0.36 |,table1_smd.csv,| | Serous | 108 (20.5%) | 35 (13.3%) | 73 (27.8%) | 0.36 |,True,True,일치
+T1_Histology_Mixed,| | Mixed | 21 (4.0%) | 7 (2.7%) | 14 (5.3%) | 0.14 |,table1_smd.csv,| | Mixed | 21 (4.0%) | 7 (2.7%) | 14 (5.3%) | 0.14 |,True,True,일치
+T1_FIGO stage_I,| FIGO 병기 | I | 327 (62.2%) | 180 (68.4%) | 147 (55.9%) | −0.26 |,table1_smd.csv,| FIGO 병기 | I | 327 (62.2%) | 180 (68.4%) | 147 (55.9%) | −0.26 |,True,True,일치
+T1_FIGO stage_II,| | II | 50 (9.5%) | 21 (8.0%) | 29 (11.0%) | 0.10 |,table1_smd.csv,| | II | 50 (9.5%) | 21 (8.0%) | 29 (11.0%) | 0.10 |,True,True,일치
+T1_FIGO stage_III,| | III | 121 (23.0%) | 54 (20.5%) | 67 (25.5%) | 0.12 |,table1_smd.csv,| | III | 121 (23.0%) | 54 (20.5%) | 67 (25.5%) | 0.12 |,True,True,일치
+T1_FIGO stage_IV,| | IV | 28 (5.3%) | 8 (3.0%) | 20 (7.6%) | 0.20 |,table1_smd.csv,| | IV | 28 (5.3%) | 8 (3.0%) | 20 (7.6%) | 0.20 |,True,True,일치
+T1_Grade_G1,| 등급 | G1 | 97 (18.4%) | 83 (31.6%) | 14 (5.3%) | −0.72 |,table1_smd.csv,| 등급 | G1 | 97 (18.4%) | 83 (31.6%) | 14 (5.3%) | −0.72 |,True,True,일치
+T1_Grade_G2,| | G2 | 118 (22.4%) | 75 (28.5%) | 43 (16.3%) | −0.29 |,table1_smd.csv,| | G2 | 118 (22.4%) | 75 (28.5%) | 43 (16.3%) | −0.29 |,True,True,일치
+T1_Grade_G3,| | G3 | 300 (57.0%) | 102 (38.8%) | 198 (75.3%) | 0.79 |,table1_smd.csv,| | G3 | 300 (57.0%) | 102 (38.8%) | 198 (75.3%) | 0.79 |,True,True,일치
+T1_Grade_High Grade,| | High Grade | 11 (2.1%) | 3 (1.1%) | 8 (3.0%) | 0.13 |,table1_smd.csv,| | High Grade | 11 (2.1%) | 3 (1.1%) | 8 (3.0%) | 0.13 |,True,True,일치
+T1_mRNAsi (RNAss),| mRNAsi | 중앙값 (IQR) | 0.394 (0.336–0.456) | 0.336 (0.296–0.364) | 0.456 (0.422–0.500) | 2.63 |,table1_smd.csv,| mRNAsi | 중앙값 (IQR) | 0.394 (0.336–0.456) | 0.336 (0.296–0.364) | 0.456 (0.422–0.500) | 2.63 |,True,True,일치
+T1_Age (years),| 나이 (세) | 중앙값 (IQR) | 64.0 (57.0–71.0) | 61.0 (55.0–70.0) | 65.0 (58.2–72.0) | 0.28 |,table1_smd.csv,| 나이 (세) | 중앙값 (IQR) | 64.0 (57.0–71.0) | 61.0 (55.0–70.0) | 65.0 (58.2–72.0) | 0.28 |,True,True,일치
+T1_ABSOLUTE purity,| ABSOLUTE 순도 | 중앙값 (IQR) | 0.760 (0.640–0.850) | 0.725 (0.600–0.818) | 0.800 (0.675–0.880) | 0.43 |,table1_smd.csv,| ABSOLUTE 순도 | 중앙값 (IQR) | 0.760 (0.640–0.850) | 0.725 (0.600–0.818) | 0.800 (0.675–0.880) | 0.43 |,True,True,일치
+vif,VIF 약 2.1,stage3_summary.json,VIF 약 2.1,True,True,일치
+ph_os_s3,III기 Schoenfeld p = 0.018,stage3_ph_tests.csv,III기 Schoenfeld p = 0.018,True,True,일치
+ph_alt,"병기를 층화한 OS 모형(HR 0.97, 0.75–1.27)",stage3_cox_results.csv,"병기를 층화한 OS 모형(HR 0.97, 0.75–1.27)",True,True,일치
+epr1,"*EPR1* 1개가 빠져 상향 49개, 비증식 24개",stage5_module_score_settings.json,"*EPR1* 1개가 빠져 상향 49개, 비증식 24개",True,True,일치

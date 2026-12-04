@@ -1,0 +1,18 @@
+{
+  "batch": {
+    "pre": {
+      "n_clusters": 21,
+      "weighted_mean_patient_entropy": 0.5146826280845417,
+      "clusters_single_patient_ge90pct": 6
+    },
+    "post": {
+      "n_clusters": 16,
+      "weighted_mean_patient_entropy": 0.8180188463720444,
+      "clusters_single_patient_ge90pct": 1
+    }
+  },
+  "n_hvg": 2000,
+  "n_pc": 30,
+  "harmony": "harmonypy 2.1.0 run_harmony, vars_use=sample, 기본 파라미터 (theta 기본, max_iter 10), random_state 0",
+  "leiden": "igraph, res 0.5 (진단), res 1.0 (주석)"
+}

@@ -1,0 +1,22 @@
+leiden_r1,cell_type,description,evidence_markers,n_cells
+0,T/NK,cytotoxic T/NK,"CD3D, CCL5, NKG7",2073
+1,T/NK,"activated T (BATF, TIGIT)","CD3D, BATF, TIGIT",532
+2,Epithelial,epithelial,"EPCAM, KRT8/18/19, WFDC2",3420
+3,Epithelial,epithelial (mostly P3),"EPCAM, PAX8, WFDC2, MSX1",1700
+4,B/plasma,B/plasma,"CD79A, MZB1, IGKC",271
+5,Smooth muscle/pericyte,pericyte/vascular SMC,"RGS5, ACTA2, MYH11",1728
+6,Smooth muscle/pericyte,smooth muscle (DES high),"DES, ACTA2, MYH11, CNN1",2111
+7,Fibroblast/stromal,fibroblast (DCN/LUM high),"DCN, LUM, COL1A1, SFRP4",2447
+8,Fibroblast/stromal,"stromal, perivascular-like","COL4A1, LUM, RGS5",1508
+9,Endothelial,endothelial (venous-like),"PECAM1, VWF, EMCN",1496
+10,Endothelial,endothelial,"PECAM1, CLDN5, CD93",1973
+11,Fibroblast/stromal,fibroblast (DCN/LUM high),"DCN, LUM, SFRP4",1218
+12,Fibroblast/stromal,stromal (MME/PDGFRA low-mid),"DCN, LUM, PDGFRA, MME",4098
+13,Fibroblast/stromal,"stromal (PAPPA, INHBA)","DCN, PDGFRA, MME",1520
+14,T/NK,T (IL7R+),"CD3D, IL7R",2212
+15,Myeloid,macrophage/monocyte,"CD68, LYZ, HLA-DRA, TYROBP",1734
+16,Ciliated epithelial,ciliated epithelial,"FOXJ1, CAPS, PIFO, RSPH1 + EPCAM",1485
+17,Fibroblast/stromal,"stromal, P1 only, low marker",DCN; ribosomal genes high,143
+18,Endothelial,"endothelial (CCL21+, lymphatic-like)","PECAM1, CCL21",228
+19,Mast,mast,"TPSAB1, CPA3",291
+20,Epithelial,"epithelial, cycling","EPCAM, KRT8, MKI67, TOP2A",347

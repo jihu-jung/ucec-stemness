@@ -1,0 +1,4 @@
+PASS test_cdr
+PASS test_pfs_equals_cdr_pfi
+PASS test_stemness_rna_and_match
+PASS test_purity_match

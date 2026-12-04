@@ -1,0 +1,87 @@
+                  cohort                                               step  n_before  n_excluded  n_after
+                     all cBioPortal ucec_tcga_pan_can_atlas_2018 샘플(환자당 1개)       NaN         NaN      529
+                    main                                      원발 종양(바코드 01)     529.0         0.0      529
+                    main                                             발현값 있음     529.0         2.0      527
+                    main                                   RNAss(mRNAsi) 있음     527.0         0.0      527
+                survival                                 PFI 시간·상태 있음 (CDR)     527.0         1.0      526
+                survival                                         PFI 시간 > 0     526.0         1.0      525
+         purity_adjusted                                 ABSOLUTE purity 있음     527.0        13.0      514
+purity_adjusted_survival                                 ABSOLUTE purity 있음     525.0        13.0      512
+              step                                                                                                                                                                                                    excluded_ids
+            발현값 있음                                                                                                                                                                                 TCGA-AP-A0LQ-01;TCGA-EY-A1GJ-01
+PFI 시간·상태 있음 (CDR)                                                                                                                                                                                                 TCGA-AJ-A3BH-01
+        PFI 시간 > 0                                                                                                                                                                                                 TCGA-AX-A3FV-01
+ABSOLUTE purity 있음 TCGA-A5-A0G1-01;TCGA-A5-A0G3-01;TCGA-A5-A0VO-01;TCGA-A5-A1OH-01;TCGA-A5-A7WJ-01;TCGA-B5-A11M-01;TCGA-B5-A11X-01;TCGA-BG-A0M9-01;TCGA-BG-A2AD-01;TCGA-BS-A0UM-01;TCGA-D1-A0ZU-01;TCGA-D1-A16F-01;TCGA-EY-A1GT-01
+ABSOLUTE purity 있음 TCGA-A5-A0G1-01;TCGA-A5-A0G3-01;TCGA-A5-A0VO-01;TCGA-A5-A1OH-01;TCGA-A5-A7WJ-01;TCGA-B5-A11M-01;TCGA-B5-A11X-01;TCGA-BG-A0M9-01;TCGA-BG-A2AD-01;TCGA-BS-A0UM-01;TCGA-D1-A0ZU-01;TCGA-D1-A16F-01;TCGA-EY-A1GT-01
+{
+ "neoadjuvant_values_all529": {
+  "No": 528,
+  "Yes": 1
+ },
+ "n_main": 527,
+ "n_survival": 525,
+ "n_purity_adjusted": 514,
+ "n_purity_adjusted_survival": 512,
+ "PFI_events_survival": 119,
+ "OS_events_survival": 87,
+ "PFI_events_purity_survival": 116,
+ "age_numeric_nonmissing_main": 524
+}
+         cohort           covariate                      column   n  n_missing
+           main             SUBTYPE                     SUBTYPE 527         20
+           main               stage AJCC_PATHOLOGIC_TUMOR_STAGE 527        527
+           main               grade                       GRADE 527          0
+           main           histology        CANCER_TYPE_DETAILED 527          0
+           main                 age                         AGE 527          3
+           main ALL (complete case)                         NaN 527        527
+       survival             SUBTYPE                     SUBTYPE 525         20
+       survival               stage AJCC_PATHOLOGIC_TUMOR_STAGE 525        525
+       survival               grade                       GRADE 525          0
+       survival           histology        CANCER_TYPE_DETAILED 525          0
+       survival                 age                         AGE 525          2
+       survival ALL (complete case)                         NaN 525        525
+purity_adjusted             SUBTYPE                     SUBTYPE 514         12
+purity_adjusted               stage AJCC_PATHOLOGIC_TUMOR_STAGE 514        514
+purity_adjusted               grade                       GRADE 514          0
+purity_adjusted           histology        CANCER_TYPE_DETAILED 514          0
+purity_adjusted                 age                         AGE 514          3
+purity_adjusted ALL (complete case)                         NaN 514        514
+covariate                                                       value  n_main  n_events_PFI_survival
+  SUBTYPE                                                UCEC_CN_HIGH     163                     65
+  SUBTYPE                                                    UCEC_MSI     148                     25
+  SUBTYPE                                                 UCEC_CN_LOW     147                     20
+  SUBTYPE                                                   UCEC_POLE      49                      3
+  SUBTYPE                                                       <NaN>      20                      6
+    stage                                                       <NaN>     527                    119
+    grade                                                          G3     301                     86
+    grade                                                          G2     118                     19
+    grade                                                          G1      97                      9
+    grade                                                  High Grade      11                      5
+histology                              Uterine Endometrioid Carcinoma     397                     71
+histology Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma     109                     40
+histology                         Uterine Mixed Endometrial Carcinoma      21                      8
+== crosstab_CANCER_TYPE_DETAILED_x_GRADE.csv
+                                                             G1   G2   G3  High Grade  All
+CANCER_TYPE_DETAILED                                                                      
+Uterine Endometrioid Carcinoma                               97  116  184           0  397
+Uterine Mixed Endometrial Carcinoma                           0    1   19           1   21
+Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma   0    1   98          10  109
+All                                                          97  118  301          11  527
+== crosstab_SUBTYPE_x_CANCER_TYPE_DETAILED.csv
+              Uterine Endometrioid Carcinoma  Uterine Mixed Endometrial Carcinoma  Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma  All
+SUBTYPE                                                                                                                                            
+<NaN>                                     16                                    0                                                            4   20
+UCEC_CN_HIGH                              55                                   11                                                           97  163
+UCEC_CN_LOW                              140                                    3                                                            4  147
+UCEC_MSI                                 141                                    5                                                            2  148
+UCEC_POLE                                 45                                    2                                                            2   49
+All                                      397                                   21                                                          109  527
+== crosstab_SUBTYPE_x_GRADE.csv
+              G1   G2   G3  High Grade  All
+SUBTYPE                                    
+<NaN>          3    5   10           2   20
+UCEC_CN_HIGH   3    9  144           7  163
+UCEC_CN_LOW   55   58   33           1  147
+UCEC_MSI      28   37   83           0  148
+UCEC_POLE      8    9   31           1   49
+All           97  118  301          11  527

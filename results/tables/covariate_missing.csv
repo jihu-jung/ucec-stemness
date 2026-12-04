@@ -1,0 +1,19 @@
+cohort,covariate,column,n,n_missing
+main,SUBTYPE,SUBTYPE,527,20
+main,stage,AJCC_PATHOLOGIC_TUMOR_STAGE,527,527
+main,grade,GRADE,527,0
+main,histology,CANCER_TYPE_DETAILED,527,0
+main,age,AGE,527,3
+main,ALL (complete case),,527,527
+survival,SUBTYPE,SUBTYPE,525,20
+survival,stage,AJCC_PATHOLOGIC_TUMOR_STAGE,525,525
+survival,grade,GRADE,525,0
+survival,histology,CANCER_TYPE_DETAILED,525,0
+survival,age,AGE,525,2
+survival,ALL (complete case),,525,525
+purity_adjusted,SUBTYPE,SUBTYPE,514,12
+purity_adjusted,stage,AJCC_PATHOLOGIC_TUMOR_STAGE,514,514
+purity_adjusted,grade,GRADE,514,0
+purity_adjusted,histology,CANCER_TYPE_DETAILED,514,0
+purity_adjusted,age,AGE,514,3
+purity_adjusted,ALL (complete case),,514,514

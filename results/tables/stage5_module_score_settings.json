@@ -1,0 +1,74 @@
+{
+ "genes": {
+  "up_all50": {
+   "n_list": 50,
+   "n_mapped": 49,
+   "n_used": 49,
+   "dropped_not_mapped": [
+    "EPR1"
+   ],
+   "dropped_low_detection": []
+  },
+  "up_nonprolif25": {
+   "n_list": 25,
+   "n_mapped": 24,
+   "n_used": 24,
+   "dropped_not_mapped": [
+    "EPR1"
+   ],
+   "dropped_low_detection": []
+  },
+  "down_cilium": {
+   "n_list": 64,
+   "n_mapped": 64,
+   "n_used": 64,
+   "dropped_not_mapped": [],
+   "dropped_low_detection": []
+  },
+  "down_stroma_wnt": {
+   "n_list": 94,
+   "n_mapped": 94,
+   "n_used": 94,
+   "dropped_not_mapped": [],
+   "dropped_low_detection": []
+  },
+  "down_vascular": {
+   "n_list": 40,
+   "n_mapped": 40,
+   "n_used": 40,
+   "dropped_not_mapped": [],
+   "dropped_low_detection": []
+  },
+  "down_immune": {
+   "n_list": 28,
+   "n_mapped": 28,
+   "n_used": 28,
+   "dropped_not_mapped": [],
+   "dropped_low_detection": []
+  },
+  "cellcycle_S": {
+   "n_list": 43,
+   "n_used": 43,
+   "missing": []
+  },
+  "cellcycle_G2M": {
+   "n_list": 54,
+   "n_used": 54,
+   "missing": []
+  }
+ },
+ "score_genes": {
+  "ctrl_size": 50,
+  "n_bins": 25,
+  "random_state": 0,
+  "layer": "log1p(normalize_total 1e4)",
+  "use_raw": false
+ },
+ "min_cells_per_patient_celltype": 20,
+ "n_G1_cells": 27301,
+ "phase_counts": {
+  "G1": 27301,
+  "S": 2964,
+  "G2M": 2270
+ }
+}

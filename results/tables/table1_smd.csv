@@ -1,0 +1,27 @@
+variable,level,Overall,Low,High,SMD
+n,,526,263,263,
+mRNAsi (RNAss),median (IQR),0.394 (0.336–0.456),0.336 (0.296–0.364),0.456 (0.422–0.500),2.63
+Age (years),median (IQR),64.0 (57.0–71.0),61.0 (55.0–70.0),65.0 (58.2–72.0),0.28
+Age (years),"Missing, n",3,2,1,
+ABSOLUTE purity,median (IQR),0.760 (0.640–0.850),0.725 (0.600–0.818),0.800 (0.675–0.880),0.43
+ABSOLUTE purity,"Missing, n",13,9,4,
+Molecular subtype,POLE,49 (9.7%),16 (6.3%),33 (13.0%),0.23
+Molecular subtype,MSI,148 (29.2%),75 (29.6%),73 (28.9%),-0.02
+Molecular subtype,CN_LOW,147 (29.1%),115 (45.5%),32 (12.6%),-0.77
+Molecular subtype,CN_HIGH,162 (32.0%),47 (18.6%),115 (45.5%),0.60
+Molecular subtype,max |SMD| over levels,,,,0.77
+Molecular subtype,"Missing, n",20,10,10,
+Histology,Endometrioid,397 (75.5%),221 (84.0%),176 (66.9%),-0.41
+Histology,Serous,108 (20.5%),35 (13.3%),73 (27.8%),0.36
+Histology,Mixed,21 (4.0%),7 (2.7%),14 (5.3%),0.14
+Histology,max |SMD| over levels,,,,0.41
+FIGO stage,I,327 (62.2%),180 (68.4%),147 (55.9%),-0.26
+FIGO stage,II,50 (9.5%),21 (8.0%),29 (11.0%),0.10
+FIGO stage,III,121 (23.0%),54 (20.5%),67 (25.5%),0.12
+FIGO stage,IV,28 (5.3%),8 (3.0%),20 (7.6%),0.20
+FIGO stage,max |SMD| over levels,,,,0.26
+Grade,G1,97 (18.4%),83 (31.6%),14 (5.3%),-0.72
+Grade,G2,118 (22.4%),75 (28.5%),43 (16.3%),-0.29
+Grade,G3,300 (57.0%),102 (38.8%),198 (75.3%),0.79
+Grade,High Grade,11 (2.1%),3 (1.1%),8 (3.0%),0.13
+Grade,max |SMD| over levels,,,,0.79

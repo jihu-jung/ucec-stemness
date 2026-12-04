@@ -1,0 +1,84 @@
+item,source,rerun,original,match
+n main,cohort_summary.json:n/main,526,526,True
+n survival,cohort_summary.json:n/survival,524,524,True
+n survival_multivariable_A,cohort_summary.json:n/survival_multivariable_A,502,502,True
+n purity_adjusted,cohort_summary.json:n/purity_adjusted,513,513,True
+events PFI_survival,cohort_summary.json:events/PFI_survival,119,119,True
+events OS_survival,cohort_summary.json:events/OS_survival,87,87,True
+events PFI_multivariable_A,cohort_summary.json:events/PFI_multivariable_A,113,113,True
+events OS_multivariable_A,cohort_summary.json:events/OS_multivariable_A,82,82,True
+mRNAsi median,cohort_summary.json:stemness_median_main,0.393967218132017,0.393967218132017,True
+RQ1 KW n,stage2_summary.json:rq1_main/n,506,506,True
+RQ1 KW omnibus_stat_H,stage2_summary.json:rq1_main/omnibus_stat_H,112.91127545093173,112.91127545093173,True
+RQ1 KW omnibus_p,stage2_summary.json:rq1_main/omnibus_p,2.5925866202223917e-24,2.5925866202223917e-24,True
+RQ1 KW epsilon_squared,stage2_summary.json:rq1_main/epsilon_squared,0.22358668406125093,0.22358668406125093,True
+purity rho,stage2_summary.json:purity_spearman_all/rho,0.25446977107364727,0.25446977107364727,True
+PFI interaction LRT p,stage3_summary.json:interaction_mRNAsi_x_subtype_PFI/p,0.599214848408228,0.599214848408228,True
+Cox PFI M0_binary n,stage3_cox_results.csv,524,524,True
+Cox PFI M0_binary events,stage3_cox_results.csv,119,119,True
+Cox PFI M0_binary HR,stage3_cox_results.csv,1.410749021611935,1.410749021611935,True
+Cox PFI M0_binary CI_lo,stage3_cox_results.csv,0.97896861153391,0.97896861153391,True
+Cox PFI M0_binary CI_hi,stage3_cox_results.csv,2.0329689619574625,2.0329689619574625,True
+Cox PFI M0_binary p,stage3_cox_results.csv,0.0649004097420539,0.0649004097420539,True
+Cox PFI M1_univariable n,stage3_cox_results.csv,524,524,True
+Cox PFI M1_univariable events,stage3_cox_results.csv,119,119,True
+Cox PFI M1_univariable HR,stage3_cox_results.csv,1.3603446848871394,1.3603446848871394,True
+Cox PFI M1_univariable CI_lo,stage3_cox_results.csv,1.127598565971696,1.127598565971696,True
+Cox PFI M1_univariable CI_hi,stage3_cox_results.csv,1.6411316203705963,1.6411316203705963,True
+Cox PFI M1_univariable p,stage3_cox_results.csv,0.0013076549982453,0.0013076549982453,True
+Cox PFI M2_multivariable_A n,stage3_cox_results.csv,502,502,True
+Cox PFI M2_multivariable_A events,stage3_cox_results.csv,113,113,True
+Cox PFI M2_multivariable_A HR,stage3_cox_results.csv,1.1492337964267971,1.1492337964267971,True
+Cox PFI M2_multivariable_A CI_lo,stage3_cox_results.csv,0.9224594970936694,0.9224594970936694,True
+Cox PFI M2_multivariable_A CI_hi,stage3_cox_results.csv,1.4317575167372767,1.4317575167372767,True
+Cox PFI M2_multivariable_A p,stage3_cox_results.csv,0.2148726395078219,0.2148726395078219,True
+Cox PFI Sa_strat_subtype n,stage3_cox_results.csv,502,502,True
+Cox PFI Sa_strat_subtype events,stage3_cox_results.csv,113,113,True
+Cox PFI Sa_strat_subtype HR,stage3_cox_results.csv,1.1503023305198812,1.1503023305198812,True
+Cox PFI Sa_strat_subtype CI_lo,stage3_cox_results.csv,0.9248254340783034,0.9248254340783034,True
+Cox PFI Sa_strat_subtype CI_hi,stage3_cox_results.csv,1.4307515806139013,1.4307515806139013,True
+Cox PFI Sa_strat_subtype p,stage3_cox_results.csv,0.2084260411104139,0.2084260411104139,True
+Cox PFI Sb2_purity_multivariable n,stage3_cox_results.csv,497,497,True
+Cox PFI Sb2_purity_multivariable events,stage3_cox_results.csv,113,113,True
+Cox PFI Sb2_purity_multivariable HR,stage3_cox_results.csv,1.0360468342193032,1.0360468342193032,True
+Cox PFI Sb2_purity_multivariable CI_lo,stage3_cox_results.csv,0.820139495289732,0.820139495289732,True
+Cox PFI Sb2_purity_multivariable CI_hi,stage3_cox_results.csv,1.3087932587817166,1.3087932587817166,True
+Cox PFI Sb2_purity_multivariable p,stage3_cox_results.csv,0.7664663347048695,0.7664663347048695,True
+Cox PFI Sc_prolif_multivariable n,stage3_cox_results.csv,502,502,True
+Cox PFI Sc_prolif_multivariable events,stage3_cox_results.csv,113,113,True
+Cox PFI Sc_prolif_multivariable HR,stage3_cox_results.csv,1.1070681832899183,1.1070681832899183,True
+Cox PFI Sc_prolif_multivariable CI_lo,stage3_cox_results.csv,0.8502183222893362,0.8502183222893362,True
+Cox PFI Sc_prolif_multivariable CI_hi,stage3_cox_results.csv,1.4415120567535342,1.4415120567535342,True
+Cox PFI Sc_prolif_multivariable p,stage3_cox_results.csv,0.4501232708832368,0.4501232708832368,True
+Cox OS M1_univariable n,stage3_cox_results.csv,524,524,True
+Cox OS M1_univariable events,stage3_cox_results.csv,87,87,True
+Cox OS M1_univariable HR,stage3_cox_results.csv,1.250936440784675,1.250936440784675,True
+Cox OS M1_univariable CI_lo,stage3_cox_results.csv,1.0025251530803343,1.0025251530803343,True
+Cox OS M1_univariable CI_hi,stage3_cox_results.csv,1.5609004662625523,1.5609004662625523,True
+Cox OS M1_univariable p,stage3_cox_results.csv,0.0474464638208259,0.0474464638208259,True
+Cox OS M2_multivariable_A n,stage3_cox_results.csv,502,502,True
+Cox OS M2_multivariable_A events,stage3_cox_results.csv,82,82,True
+Cox OS M2_multivariable_A HR,stage3_cox_results.csv,0.9644161782888616,0.9644161782888616,True
+Cox OS M2_multivariable_A CI_lo,stage3_cox_results.csv,0.7410941653493918,0.7410941653493918,True
+Cox OS M2_multivariable_A CI_hi,stage3_cox_results.csv,1.2550342566882775,1.2550342566882775,True
+Cox OS M2_multivariable_A p,stage3_cox_results.csv,0.7874599305543011,0.7874599305543011,True
+DE main_group_plus_subtype FDR_lt_0.05,stage4_de_counts.csv,9042,9042,True
+DE main_group_plus_subtype sig_up,stage4_de_counts.csv,4,4,True
+DE main_group_plus_subtype sig_down,stage4_de_counts.csv,639,639,True
+DE sens_group_unadjusted FDR_lt_0.05,stage4_de_counts.csv,10421,10421,True
+DE sens_group_unadjusted sig_up,stage4_de_counts.csv,108,108,True
+DE sens_group_unadjusted sig_down,stage4_de_counts.csv,912,912,True
+DE sens_continuous_plus_subtype FDR_lt_0.05,stage4_de_counts.csv,10840,10840,True
+DE sens_continuous_plus_subtype sig_up,stage4_de_counts.csv,110,110,True
+DE sens_continuous_plus_subtype sig_down,stage4_de_counts.csv,1270,1270,True
+GSEA Hallmark padj<0.05 n ,stage4_gsea_hallmark.csv,35,35,True
+purity DE FDR05,stage5prep_summary.json:purity_vs_main/purity/FDR05,8777,8777,True
+purity DE up,stage5prep_summary.json:purity_vs_main/purity/up,9,9,True
+purity DE down,stage5prep_summary.json:purity_vs_main/purity/down,548,548,True
+up signature n_nonprolif,stage5prep_summary.json:up_signature/n_nonprolif,25,25,True
+scRNA n_cells_final,stage5_qc_summary.json:n_cells_final,32535,32535,True
+scRNA n_genes_final,stage5_qc_summary.json:n_genes_final,27247,27247,True
+Harmony post weighted_mean_patient_entropy,stage5_integration_summary.json:batch/post/weighted_mean_patient_entropy,0.8180188463720444,0.8180188463720444,True
+Harmony post n_clusters,stage5_integration_summary.json:batch/post/n_clusters,16,16,True
+scRNA cell type totals,stage5_celltype_composition_by_patient.csv,"{'Epithelial': 5467, 'Ciliated epithelial': 1485, 'Fibroblast/stromal': 10934, 'Smooth muscle/pericyte': 3839, 'Endothelial': 3697, 'T/NK': 4817, 'Myeloid': 1734, 'B/plasma': 271, 'Mast': 291}","{'Epithelial': 5467, 'Ciliated epithelial': 1485, 'Fibroblast/stromal': 10934, 'Smooth muscle/pericyte': 3839, 'Endothelial': 3697, 'T/NK': 4817, 'Myeloid': 1734, 'B/plasma': 271, 'Mast': 291}",True
+scRNA patient x celltype score means (max abs diff),stage5_scores_patient_celltype_mean.csv,0.0,0.0,True

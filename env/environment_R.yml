@@ -1,0 +1,15 @@
+# ucec-stemness R 환경 (클라우드 작업공간, 2026-12-02 설치 확인 — 실제 로드 버전은 R_sessionInfo.txt)
+name: ucec-stemness-r
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.5.3
+  - bioconductor-limma=3.68.5
+  - bioconductor-fgsea=1.36.2
+  - bioconductor-biocparallel=1.44.0
+  - r-msigdbr=26.1.1        # 설치는 됐으나 Hallmark 데이터 다운로드(zenodo.org)가 차단되어 사용 안 함
+  - r-data.table=1.18.6.1
+  - r-jsonlite=2.0.0
+# Hallmark 유전자 세트: conda-forge r-msigdbr-7.5.1-r42hc72bb7e_1.tar.bz2 (md5 043d9366f8bc1b932154fad530eb5c96)에
+# 내장된 MSigDB v7.5.1 데이터에서 추출 → data/genesets/h.all.v7.5.1.symbols.from_msigdbr.gmt (50 세트)

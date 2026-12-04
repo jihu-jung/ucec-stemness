@@ -1,0 +1,11 @@
+option,endpoint,df,n_complete,events,EPV
+A0 원안: mRNAsi+age+stage4+grade4+subtype,PFI,11,503,113,10.3
+A0 원안: mRNAsi+age+stage4+grade4+subtype,OS,11,503,82,7.5
+A 권장: mRNAsi+age+stage4+grade2+subtype,PFI,9,503,113,12.6
+A 권장: mRNAsi+age+stage4+grade2+subtype,OS,9,503,82,9.1
+B: mRNAsi+age+stage3+grade2+subtype,PFI,8,503,113,14.1
+B: mRNAsi+age+stage3+grade2+subtype,OS,8,503,82,10.2
+C: mRNAsi+age+stage4+subtype (등급 제외),PFI,8,503,113,14.1
+C: mRNAsi+age+stage4+subtype (등급 제외),OS,8,503,82,10.2
+M1 단변량: mRNAsi,PFI,1,525,119,119.0
+M1 단변량: mRNAsi,OS,1,525,87,87.0

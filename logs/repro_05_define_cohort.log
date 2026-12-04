@@ -1,0 +1,51 @@
+                                  cohort                                                step  n_before  n_excluded  n_after
+                                     all cBioPortal ucec_tcga_pan_can_atlas_2018 샘플 (환자당 1개)       NaN         NaN      529
+                                    main                                       원발 종양(바코드 01)     529.0         0.0      529
+                                    main                                              발현값 있음     529.0         2.0      527
+                                    main                                    RNAss(mRNAsi) 있음     527.0         0.0      527
+                                    main                              신보조요법 이력 없음 (사전 계획 3절)     527.0         1.0      526
+                                survival                                  PFI 시간·상태 있음 (CDR)     526.0         1.0      525
+                                survival                                          PFI 시간 > 0     525.0         1.0      524
+                survival_multivariable_A                       공변량 완전 사례 (나이·FIGO 병기·등급2·아형)     524.0        22.0      502
+                         purity_adjusted                                  ABSOLUTE purity 있음     526.0        13.0      513
+                purity_adjusted_survival                                  ABSOLUTE purity 있음     524.0        13.0      511
+purity_adjusted_survival_multivariable_A                                  ABSOLUTE purity 있음     502.0         5.0      497
+            sensitivity_incl_neoadjuvant                    주 분석 + 신보조요법 환자(TCGA-B5-A0JN) 포함       NaN         NaN      527
+{
+ "stemness_median_main": 0.393967218132017,
+ "stemness_mean_main": 0.3951051461701868,
+ "stemness_sd_main": 0.0895668484442665,
+ "n_ties_at_median": 0,
+ "n_by_group_main": {
+  "High": 263,
+  "Low": 263
+ },
+ "n": {
+  "main": 526,
+  "survival": 524,
+  "survival_multivariable_A": 502,
+  "purity_adjusted": 513,
+  "purity_adjusted_survival": 511,
+  "purity_adjusted_survival_multivariable_A": 497,
+  "sensitivity_incl_neoadjuvant": 527
+ },
+ "events": {
+  "PFI_survival": 119,
+  "OS_survival": 87,
+  "PFI_multivariable_A": 113,
+  "OS_multivariable_A": 82,
+  "PFI_purity_survival": 116,
+  "PFI_purity_multivariable_A": 113
+ },
+ "EPV_multivariable_A": {
+  "df": 9,
+  "PFI": 12.6,
+  "OS": 9.1
+ },
+ "neoadjuvant_patient": [
+  "TCGA-B5-A0JN-01"
+ ],
+ "neoadjuvant_patient_stemness_group": [
+  "High"
+ ]
+}

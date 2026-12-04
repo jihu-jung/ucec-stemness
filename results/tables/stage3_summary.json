@@ -1,0 +1,39 @@
+{
+ "SD_mRNAsi_main": 0.0895668484442665,
+ "mean_mRNAsi_main": 0.3951051461701868,
+ "median_cut": 0.393967218132017,
+ "interaction_mRNAsi_x_subtype_PFI": {
+  "n": 502,
+  "LRT_chi2": 1.8728352204927887,
+  "df": 3,
+  "p": 0.599214848408228
+ },
+ "subtype_logrank_descriptive_PFI": {
+  "n": 504,
+  "chi2": 48.59726149905488,
+  "df": 3,
+  "p": 1.5891339649857029e-10,
+  "note": "기술적 제시용, 확정 해석 안 함"
+ },
+ "VIF_prolif_model_PFI": {
+  "mRNAsi_perSD": 2.0951887223607244,
+  "prolif_z_main": 2.038316275497941
+ },
+ "interaction_mRNAsi_x_subtype_OS": {
+  "n": 502,
+  "LRT_chi2": 4.291840906259381,
+  "df": 3,
+  "p": 0.23162621631846764
+ },
+ "subtype_logrank_descriptive_OS": {
+  "n": 504,
+  "chi2": 41.60358768884339,
+  "df": 3,
+  "p": 4.8695330663721096e-09,
+  "note": "기술적 제시용, 확정 해석 안 함"
+ },
+ "VIF_prolif_model_OS": {
+  "mRNAsi_perSD": 2.0951887223607244,
+  "prolif_z_main": 2.038316275497941
+ }
+}

@@ -1,0 +1,116 @@
+endpoint                         model   n  events    HR  CI_lo  CI_hi       p  EPV
+     PFI                     M0_binary 524     119  1.41  0.979   2.03  0.0649  119
+     PFI                M1_univariable 524     119  1.36   1.13   1.64 0.00131  119
+     PFI            M2_multivariable_A 502     113  1.15  0.922   1.43   0.215 12.6
+     PFI        M1b_univariable_same_n 502     113  1.36   1.12   1.65  0.0018  113
+     PFI              Sa_strat_subtype 502     113  1.15  0.925   1.43   0.208 18.8
+     PFI        Sb1_purity_univariable 511     116   1.3   1.07   1.58 0.00814   58
+     PFI      Sb2_purity_multivariable 497     113  1.04   0.82   1.31   0.766 11.3
+     PFI       Sc_prolif_multivariable 502     113  1.11   0.85   1.44    0.45 11.3
+     PFI        Sc0_prolif_univariable 524     119  1.25  0.965   1.61  0.0907 59.5
+     PFI                  Sd_histology 502     113  1.15  0.925   1.43   0.209 10.3
+     PFI   Se1_incl_neoadj_univariable 525     119  1.35   1.12   1.63 0.00158  119
+     PFI Se2_incl_neoadj_multivariable 503     113  1.14  0.914   1.42   0.244 12.6
+     PFI               X1_subtype_only 502     113  1.22   0.99   1.52  0.0622 28.2
+     PFI        X2_clinical_no_subtype 502     113  1.11  0.903   1.37   0.317 18.8
+     PFI                 X3_within_MSI 147      25   1.3  0.834   2.01   0.248   25
+     PFI              X3_within_CN_LOW 146      20  1.24  0.724   2.11   0.438   20
+     PFI             X3_within_CN_HIGH 162      65  1.19  0.903   1.57   0.215   65
+     PFI                X3_within_POLE  49       3   NaN    NaN    NaN     NaN  NaN
+      OS                     M0_binary 524      87  1.52  0.985   2.33  0.0586   87
+      OS                M1_univariable 524      87  1.25      1   1.56  0.0474   87
+      OS            M2_multivariable_A 502      82 0.964  0.741   1.26   0.787  9.1
+      OS        M1b_univariable_same_n 502      82  1.26      1   1.58  0.0496   82
+      OS              Sa_strat_subtype 502      82 0.962  0.741   1.25   0.773 13.7
+      OS        Sb1_purity_univariable 511      85  1.23  0.978   1.55  0.0761 42.5
+      OS      Sb2_purity_multivariable 497      81  0.88  0.666   1.16   0.371  8.1
+      OS       Sc_prolif_multivariable 502      82 0.923  0.678   1.26   0.611  8.2
+      OS        Sc0_prolif_univariable 524      87  1.04  0.766   1.42   0.793 43.5
+      OS                  Sd_histology 502      82 0.963  0.742   1.25    0.78  7.5
+      OS   Se1_incl_neoadj_univariable 525      87  1.24  0.997   1.55  0.0532   87
+      OS Se2_incl_neoadj_multivariable 503      82 0.945  0.726   1.23   0.673  9.1
+      OS             PHalt_strat_stage 502      82 0.974  0.747   1.27   0.847 13.7
+      OS               X1_subtype_only 502      82  1.07  0.834   1.38   0.586 20.5
+      OS        X2_clinical_no_subtype 502      82 0.909  0.708   1.17   0.456 13.7
+      OS                 X3_within_MSI 147      18  1.21  0.709   2.06   0.485   18
+      OS              X3_within_CN_LOW 146      12  1.64  0.788   3.42   0.186   12
+      OS             X3_within_CN_HIGH 162      50 0.966  0.705   1.32   0.828   50
+      OS                X3_within_POLE  49       2   NaN    NaN    NaN     NaN  NaN
+endpoint           group   n  events  median_months  surv_60mo  logrank_chi2  logrank_p
+     PFI            High 262      70            inf      0.658          3.44     0.0636
+     PFI             Low 262      49            inf      0.726          3.44     0.0636
+     PFI    subtype_POLE  49       3            inf      0.918           NaN        NaN
+     PFI     subtype_MSI 147      25            inf      0.773           NaN        NaN
+     PFI  subtype_CN_LOW 146      20            inf      0.798           NaN        NaN
+     PFI subtype_CN_HIGH 162      65           44.9      0.472           NaN        NaN
+      OS            High 262      53            113      0.716          3.63     0.0569
+      OS             Low 262      34            inf      0.815          3.63     0.0569
+      OS    subtype_POLE  49       2            inf      0.977           NaN        NaN
+      OS     subtype_MSI 147      18            inf      0.822           NaN        NaN
+      OS  subtype_CN_LOW 146      12            inf      0.876           NaN        NaN
+      OS subtype_CN_HIGH 162      50           77.3      0.542           NaN        NaN
+endpoint model   n       knots_SDunits  LRT_chi2_nonlinear  df  p_nonlinear
+     PFI    M1 524 -1.258;-0.013;1.266            0.000154   1         0.99
+     PFI    M2 502 -1.258;-0.013;1.266              0.0132   1        0.908
+      OS    M1 524 -1.258;-0.013;1.266               0.412   1        0.521
+      OS    M2 502 -1.258;-0.013;1.266            0.000394   1        0.984
+endpoint              model         term    chi2      p
+     PFI     M1_univariable mRNAsi_perSD   0.118  0.732
+     PFI M2_multivariable_A        age10   0.148  0.701
+     PFI M2_multivariable_A grade_G3High   0.424  0.515
+     PFI M2_multivariable_A mRNAsi_perSD  0.0338  0.854
+     PFI M2_multivariable_A     stage_II    2.96 0.0853
+     PFI M2_multivariable_A    stage_III   0.064    0.8
+     PFI M2_multivariable_A     stage_IV 0.00845  0.927
+     PFI M2_multivariable_A  sub_CN_HIGH   0.476   0.49
+     PFI M2_multivariable_A      sub_MSI   0.875  0.349
+     PFI M2_multivariable_A     sub_POLE  0.0864  0.769
+      OS     M1_univariable mRNAsi_perSD    1.74  0.187
+      OS M2_multivariable_A        age10   0.511  0.475
+      OS M2_multivariable_A grade_G3High   0.119   0.73
+      OS M2_multivariable_A mRNAsi_perSD     2.5  0.114
+      OS M2_multivariable_A     stage_II   0.715  0.398
+      OS M2_multivariable_A    stage_III    5.62 0.0178
+      OS M2_multivariable_A     stage_IV     3.6 0.0579
+      OS M2_multivariable_A  sub_CN_HIGH   0.934  0.334
+      OS M2_multivariable_A      sub_MSI    1.44   0.23
+      OS M2_multivariable_A     sub_POLE    0.13  0.718
+{
+ "SD_mRNAsi_main": 0.0895668484442665,
+ "mean_mRNAsi_main": 0.3951051461701868,
+ "median_cut": 0.393967218132017,
+ "interaction_mRNAsi_x_subtype_PFI": {
+  "n": 502,
+  "LRT_chi2": 1.8728352204927887,
+  "df": 3,
+  "p": 0.599214848408228
+ },
+ "subtype_logrank_descriptive_PFI": {
+  "n": 504,
+  "chi2": 48.59726149905488,
+  "df": 3,
+  "p": 1.5891339649857029e-10,
+  "note": "기술적 제시용, 확정 해석 안 함"
+ },
+ "VIF_prolif_model_PFI": {
+  "mRNAsi_perSD": 2.0951887223607244,
+  "prolif_z_main": 2.038316275497941
+ },
+ "interaction_mRNAsi_x_subtype_OS": {
+  "n": 502,
+  "LRT_chi2": 4.291840906259381,
+  "df": 3,
+  "p": 0.23162621631846764
+ },
+ "subtype_logrank_descriptive_OS": {
+  "n": 504,
+  "chi2": 41.60358768884339,
+  "df": 3,
+  "p": 4.8695330663721096e-09,
+  "note": "기술적 제시용, 확정 해석 안 함"
+ },
+ "VIF_prolif_model_OS": {
+  "mRNAsi_perSD": 2.0951887223607244,
+  "prolif_z_main": 2.038316275497941
+ }
+}

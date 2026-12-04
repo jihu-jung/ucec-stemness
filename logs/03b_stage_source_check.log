@@ -1,0 +1,50 @@
+== clinical_stage
+clinical_stage
+Stage IA       161
+Stage IB       139
+Stage IIIA      38
+Stage II        32
+Stage IIIC      32
+Stage IC        24
+Stage IVB       22
+Stage IIIC2     22
+Stage IIIC1     21
+Stage IIB       12
+Stage IIIB       6
+Stage IIA        6
+Stage IV         4
+Stage I          3
+Stage IVA        3
+Stage III        2
+== ajcc_pathologic_tumor_stage
+ajcc_pathologic_tumor_stage
+[Not Applicable]    527
+== histological_grade
+histological_grade
+G3            301
+G2            118
+G1             97
+High Grade     11
+== histological_type
+histological_type
+Endometrioid endometrial adenocarcinoma    397
+Serous endometrial adenocarcinoma          109
+Mixed serous and endometrioid               21
+== cBioPortal stage-like cols: ['AJCC_PATHOLOGIC_TUMOR_STAGE', 'PATH_M_STAGE', 'PATH_N_STAGE', 'PATH_T_STAGE']
+PATH_T_STAGE {'<NaN>': 527}
+PATH_N_STAGE {'<NaN>': 527}
+PATH_M_STAGE {'<NaN>': 527}
+AJCC_STAGING_EDITION {'2009': 276, '1988': 153, '<NaN>': 72, '1995': 26}
+== clinical_stage 대분류 (main)
+clinical_stage
+I      327
+III    121
+II      50
+IV      29
+== 대분류별 PFI 사건 (survival)
+PFI             0.0  1.0
+clinical_stage          
+I               278   48
+II               42    8
+III              77   43
+IV                9   20

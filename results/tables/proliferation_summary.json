@@ -1,0 +1,53 @@
+{
+ "definition": "mean z-score of log2(RSEM+1) over Hallmark E2F_TARGETS ∪ G2M_CHECKPOINT (MSigDB v7.5.1), Entrez-matched",
+ "n_union_entrez": 327,
+ "n_E2F": 200,
+ "n_G2M": 200,
+ "n_matched_rows": 328,
+ "n_rows_dropped_NaN": 0,
+ "n_duplicate_rows_dropped": 1,
+ "n_genes_used": 327,
+ "n_genes_used_E2F": 200,
+ "n_genes_used_G2M": 200,
+ "score_sd_main": 0.4951371988353098,
+ "n_main": 526,
+ "MKI67_rows": 1,
+ "spearman_mRNAsi_vs_prolif": {
+  "rho": 0.6804581290384424,
+  "p": 9.049957028274242e-73
+ },
+ "spearman_mRNAsi_vs_MKI67": {
+  "rho": 0.5524873053376714,
+  "p": 2.2816066339415497e-43
+ },
+ "spearman_prolif_vs_MKI67": {
+  "rho": 0.7485953976542202,
+  "p": 1.4111205799837591e-95
+ },
+ "spearman_mRNAsi_vs_prolif_by_subtype": [
+  {
+   "subtype": "CN_HIGH",
+   "n": 162,
+   "rho": 0.424537901465082,
+   "p": 1.799275478792275e-08
+  },
+  {
+   "subtype": "CN_LOW",
+   "n": 147,
+   "rho": 0.7084753190428337,
+   "p": 1.0480714840614489e-23
+  },
+  {
+   "subtype": "MSI",
+   "n": 148,
+   "rho": 0.6475788211166927,
+   "p": 5.875604366274819e-19
+  },
+  {
+   "subtype": "POLE",
+   "n": 49,
+   "rho": 0.6677551020408162,
+   "p": 1.595616322823763e-07
+  }
+ ]
+}

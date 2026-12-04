@@ -1,0 +1,14 @@
+{
+  "C_N": 50,
+  "C_hallmark": 19,
+  "C_tirosh": 13,
+  "C_excluded": 22,
+  "C_nonprolif": 28,
+  "overlap_C_vs_continuous_top50": 40,
+  "overlap_nonprolif": 20,
+  "D_candidates": 110,
+  "D_nonprolif_available": 46,
+  "D_rank_of_30th_in_candidates": 59,
+  "D_logFC_30th": 0.5471,
+  "D_added_beyond_top50": ["ASPM", "FOXM1", "NCAPG", "CKMT1B", "NCAPH"]
+}

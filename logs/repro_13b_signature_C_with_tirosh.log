@@ -1,0 +1,16 @@
+List of 7
+ $ C_N                          : int 50
+ $ C_hallmark                   : int 19
+ $ C_tirosh                     : int 13
+ $ C_excluded                   : int 22
+ $ C_nonprolif                  : int 28
+ $ overlap_C_vs_continuous_top50: int 40
+ $ overlap_nonprolif            : int 20
+C nonprolif: TNNT1 CBS ACTL8 UCHL1 MCM10 CDCA5 BARX1 DDC OIP5 YBX2 ORC1L FAM83D DHRS2 EPR1 NMU GSG2 TEX19 KLC3 GLDC C1orf135 DUSP9 TERT ESCO2 DEPDC1B TMEM171 NEIL3 CKMT1A NCAPG 
+continuous nonprolif: ACTL8 MCM10 EPR1 DHRS2 CDCA5 OIP5 TNNT1 TERT FAM83D ESCO2 ORC1L GLDC DEPDC1B DUSP9 KLRG2 C1orf135 GSG2 MT1A NMU NEIL3 SGOL1 CBS CKMT1A MND1 RDM1 
+List of 5
+ $ D_candidates                : int 110
+ $ D_nonprolif_available       : int 46
+ $ D_rank_of_30th_in_candidates: int 59
+ $ D_logFC_30th                : num 0.547
+ $ D_added_beyond_top50        : chr [1:5] "ASPM" "FOXM1" "NCAPG" "CKMT1B" ...

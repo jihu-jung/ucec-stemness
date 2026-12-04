@@ -1,0 +1,4 @@
+model,tested,FDR_lt_0.05,sig_up,sig_down
+main_group_plus_subtype,16775,9042,4,639
+sens_group_unadjusted,16775,10421,108,912
+sens_continuous_plus_subtype,16775,10840,110,1270

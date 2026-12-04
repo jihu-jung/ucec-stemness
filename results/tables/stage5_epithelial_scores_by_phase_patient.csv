@@ -1,0 +1,11 @@
+patient,cycling,up_all50,up_nonprolif25,n_cells
+Patient1,G1,-0.0062,-0.0059,375
+Patient1,S/G2M,0.1291,0.0577,30
+Patient2,G1,-0.0098,-0.0114,648
+Patient2,S/G2M,-0.0023,-0.0105,40
+Patient3,G1,-0.012,-0.0136,1950
+Patient3,S/G2M,0.1171,0.0492,562
+Patient4,G1,-0.0121,-0.0099,1300
+Patient4,S/G2M,0.0791,0.032,143
+Patient5,G1,-0.0089,-0.0106,397
+Patient5,S/G2M,0.0868,0.0391,22

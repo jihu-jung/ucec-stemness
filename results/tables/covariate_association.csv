@@ -1,0 +1,7 @@
+var1,var2,n,cramers_v
+subtype,histology,507,0.48
+subtype,grade4,507,0.326
+histology,grade4,527,0.356
+subtype,stage4,507,0.199
+histology,stage4,527,0.226
+grade4,stage4,527,0.188

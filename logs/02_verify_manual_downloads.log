@@ -1,0 +1,207 @@
+{
+ "cdr": {
+  "sheets": [
+   "TCGA-CDR",
+   "TCGA-CDR_Notes",
+   "ExtraEndpoints",
+   "ExtraEndpoints_Notes",
+   "Table4_PHAssumptionTests",
+   "Table5_PHAssumptionTests",
+   "TSS_Info",
+   "Fig2EFG_AdditionalInfo"
+  ],
+  "main_sheet_shape": [
+   11160,
+   34
+  ],
+  "main_columns": [
+   "Unnamed: 0",
+   "bcr_patient_barcode",
+   "type",
+   "age_at_initial_pathologic_diagnosis",
+   "gender",
+   "race",
+   "ajcc_pathologic_tumor_stage",
+   "clinical_stage",
+   "histological_type",
+   "histological_grade",
+   "initial_pathologic_dx_year",
+   "menopause_status",
+   "birth_days_to",
+   "vital_status",
+   "tumor_status",
+   "last_contact_days_to",
+   "death_days_to",
+   "cause_of_death",
+   "new_tumor_event_type",
+   "new_tumor_event_site",
+   "new_tumor_event_site_other",
+   "new_tumor_event_dx_days_to",
+   "treatment_outcome_first_course",
+   "margin_status",
+   "residual_tumor",
+   "OS",
+   "OS.time",
+   "DSS",
+   "DSS.time",
+   "DFI",
+   "DFI.time",
+   "PFI",
+   "PFI.time",
+   "Redaction"
+  ],
+  "n_types": 33,
+  "ucec_rows": 548,
+  "ucec_barcode_unique": true,
+  "ucec_barcode_format_ok": true,
+  "ucec_matched_to_cbioportal_patients": 529,
+  "cbioportal_patients_not_in_cdr": [],
+  "cdr_ucec_not_in_cbioportal": 19,
+  "extra_endpoints_columns": [
+   "Unnamed: 0",
+   "bcr_patient_barcode",
+   "type",
+   "PFI.1",
+   "PFI.time.1",
+   "PFI.2",
+   "PFI.time.2",
+   "PFS",
+   "PFS.time",
+   "DSS_cr",
+   "DSS.time.cr",
+   "DFI.cr",
+   "DFI.time.cr",
+   "PFI.cr",
+   "PFI.time.cr",
+   "PFI.1.cr",
+   "PFI.time.1.cr",
+   "PFI.2.cr",
+   "PFI.time.2.cr"
+  ],
+  "notes_rows_mentioning_PFI": [
+   "nan | For clinical outcome endpoints, we recommend the use of PFI for progression-free interval, and OS for overall survival. Both endpoints are relatively accurate. Given the relatively short follow-up time, PFI is preferred over OS. Detailed recommendations please refer to Table 3 in the accompanying paper. | nan",
+   "nan | PFI: progression-free interval event, 1 for patient having new tumor event whether it was a progression of disease, local recurrence, distant metastasis, new primary tumors all sites , or died with the cancer without new tumor event, including cases with a new tumor event whose type is N/A. | nan",
+   "nan | PFI.time: progression-free interval time in days, for events, either new_tumor_event_dx_days_to or death_days_to,  whichever is applicable; or for censored cases, either last_contact_days_to or death_days_to, whichever is applicable. | nan"
+  ]
+ },
+ "pfs_comparison": {
+  "note": "cBioPortal PFS_MONTHS(월) vs CDR time(일)/divisor. status: cBioPortal '1:...'=1",
+  "cb_PFS_vs_cdr_PFI": {
+   "n_both_status": 529,
+   "status_agree": 529,
+   "time_n_both": 528,
+   "time_maxabsdiff_months_div30.4375": 0.1518760127310088,
+   "time_n_absdiff_gt_0.1mo_div30.4375": 2,
+   "time_maxabsdiff_months_div30.4": 0.12610140000001024,
+   "time_n_absdiff_gt_0.1mo_div30.4": 1,
+   "time_maxabsdiff_months_div30.0": 3.134434733333336,
+   "time_n_absdiff_gt_0.1mo_div30.0": 466
+  },
+  "cb_PFS_vs_cdr_ExtraEndpoints_PFS": {
+   "n_both_status": 529,
+   "status_agree": 505,
+   "time_n_both": 528,
+   "time_maxabsdiff_months_div30.4375": 0.1518760127310088,
+   "time_n_absdiff_gt_0.1mo_div30.4375": 2,
+   "time_maxabsdiff_months_div30.4": 0.12610140000001024,
+   "time_n_absdiff_gt_0.1mo_div30.4": 1,
+   "time_maxabsdiff_months_div30.0": 3.134434733333336,
+   "time_n_absdiff_gt_0.1mo_div30.0": 466
+  },
+  "cb_OS_vs_cdr_OS": {
+   "n_both_status": 529,
+   "status_agree": 529,
+   "time_n_both": 528,
+   "time_maxabsdiff_months_div30.4375": 0.1518760127310088,
+   "time_n_absdiff_gt_0.1mo_div30.4375": 3,
+   "time_maxabsdiff_months_div30.4": 0.12610140000001024,
+   "time_n_absdiff_gt_0.1mo_div30.4": 2,
+   "time_maxabsdiff_months_div30.0": 3.134434733333336,
+   "time_n_absdiff_gt_0.1mo_div30.0": 476
+  },
+  "cb_PFS_STATUS_labels": {
+   "0:CENSORED": 410,
+   "1:PROGRESSION": 119
+  }
+ },
+ "purity": {
+  "shape": [
+   10786,
+   10
+  ],
+  "columns": [
+   "array",
+   "sample",
+   "call status",
+   "purity",
+   "ploidy",
+   "Genome doublings",
+   "Coverage for 80% power",
+   "Cancer DNA fraction",
+   "Subclonal genome fraction",
+   "solution"
+  ],
+  "array_id_format_15char": false,
+  "sample_col_prefix_matches_array": false,
+  "array_unique": true,
+  "ucec_rows_by_cbioportal_sample_id": 517,
+  "ucec_rows_by_patient_id_any_sampletype": 518,
+  "ucec_sampletype_codes": {
+   "01": 517,
+   "02": 1
+  },
+  "ucec_call_status": {
+   "called": 493,
+   "maf_call": 15,
+   "legacy_call": 7,
+   "NaN": 1,
+   "snp_call": 1
+  },
+  "ucec_purity_nonmissing": 516,
+  "ucec_purity_min": 0.2,
+  "ucec_purity_max": 1.0,
+  "cbioportal_samples_without_purity": 12,
+  "expr_samples_with_purity": 515
+ },
+ "stemness": {
+  "raw_layout": "행=점수 종류, 열=샘플 (wide) → 전치해서 사용",
+  "score_rows": [
+   "RNAss",
+   "EREG.EXPss"
+  ],
+  "n_samples_all": 10885,
+  "sample_id_format_15char": false,
+  "sample_id_unique": true,
+  "all_sampletype_codes": {
+   "01": 9551,
+   "11": 710,
+   "06": 394,
+   "03": 173,
+   "02": 45,
+   "05": 11,
+   "07": 1
+  },
+  "ucec_samples_by_cbioportal_sample_id": 527,
+  "ucec_rows_by_patient_id_any_sampletype": 550,
+  "ucec_sampletype_codes": {
+   "01": 527,
+   "11": 22,
+   "02": 1
+  },
+  "ucec_RNAss_nonmissing": 527,
+  "ucec_RNAss_min": 0.103672039376528,
+  "ucec_RNAss_max": 0.672644754084223,
+  "all_RNAss_min": 0.0,
+  "all_RNAss_max": 1.0,
+  "expr_samples_with_RNAss": 527,
+  "cbioportal_samples_without_RNAss": [
+   "TCGA-AP-A0LQ-01",
+   "TCGA-EY-A1GJ-01"
+  ]
+ },
+ "overlap": {
+  "expr_and_RNAss": 527,
+  "expr_RNAss_purity": 515,
+  "expr_RNAss_cdr": 527
+ }
+}

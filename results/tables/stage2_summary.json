@@ -1,0 +1,55 @@
+{
+ "stemness_median_cut": 0.393967218132017,
+ "rq1_main": {
+  "n": 506,
+  "n_subtype_missing_excluded": 20,
+  "brown_forsythe_W": 0.16587811303717398,
+  "brown_forsythe_p": 0.9193563037620511,
+  "all_groups_normal": false,
+  "equal_variance": true,
+  "test_selected": "Kruskal-Wallis + Dunn (BH)",
+  "omnibus_stat_H": 112.91127545093173,
+  "omnibus_df": 3,
+  "omnibus_p": 2.5925866202223917e-24,
+  "epsilon_squared": 0.22358668406125093
+ },
+ "rq1_sensitivity_incl_neoadjuvant": {
+  "n": 507,
+  "n_subtype_missing_excluded": 20,
+  "brown_forsythe_W": 0.17271969980239604,
+  "brown_forsythe_p": 0.9148293192614854,
+  "all_groups_normal": false,
+  "equal_variance": true,
+  "test_selected": "Kruskal-Wallis + Dunn (BH)",
+  "omnibus_stat_H": 113.72060273694115,
+  "omnibus_df": 3,
+  "omnibus_p": 1.7358585496078376e-24,
+  "epsilon_squared": 0.22474427418367815
+ },
+ "purity_spearman_all": {
+  "n": 513,
+  "rho": 0.25446977107364727,
+  "p": 5.033451955059536e-09
+ },
+ "purity_by_subtype_kruskal": {
+  "H": 5.807272251404842,
+  "p": 0.1213727484361932
+ },
+ "purity_adjusted_ols": {
+  "n": 501,
+  "reference": "CN_LOW",
+  "cov_type": "HC3",
+  "subtype_wald_unadjusted": {
+   "F": 129.79190718993385,
+   "p": 5.996772436129194e-28
+  },
+  "subtype_wald_purity_adjusted": {
+   "F": 129.44070444700844,
+   "p": 7.138398314729456e-28
+  },
+  "purity_coef": 0.1312215593450524,
+  "purity_p": 2.1807031554961844e-08,
+  "r2_unadjusted": 0.21232980448145566,
+  "r2_adjusted": 0.2683967820732788
+ }
+}

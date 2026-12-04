@@ -1,0 +1,334 @@
+{
+  "purity_model_n": 501,
+  "purity_model_n_High": 252,
+  "purity_model_n_Low": 249,
+  "purity_model_excluded_no_purity": 5,
+  "purity_vs_main": {
+    "main": {
+      "n": 506,
+      "FDR05": 9042,
+      "up": 4,
+      "down": 639
+    },
+    "purity": {
+      "n": 501,
+      "FDR05": 8777,
+      "up": 9,
+      "down": 548
+    },
+    "shared_up": 4,
+    "shared_down": 502,
+    "main_down_lost_in_purity": 137,
+    "main_down_lost_but_FDR05_same_direction": 137,
+    "new_in_purity": 51,
+    "opposite": 0,
+    "logFC_pearson_all": 0.983844160137476,
+    "logFC_pearson_main_sig": 0.936460782727445,
+    "median_logFC_ratio_main_down": 0.950946514519236
+  },
+  "tirosh": {
+    "source": "Seurat 5.5.1 cc.genes / cc.genes.updated.2019 (doc source doi:10.1126/science.aad0501)",
+    "n_S": 43,
+    "n_G2M": 54,
+    "n_symbols_union": 103,
+    "n_symbols_mapped_to_entrez": 100,
+    "unmapped_symbols": ["MLF1IP", "FAM64A", "HN1"]
+  },
+  "scrna_features": {
+    "n": 33538,
+    "ensembl_prefix_ok": true
+  },
+  "up_signature": {
+    "model": "sens_continuous_plus_subtype",
+    "n_candidates": 110,
+    "N": 50,
+    "logFC_range": [0.562486201800411, 0.767517942382733],
+    "n_hallmark_E2F_G2M": 20,
+    "n_tirosh": 16,
+    "n_excluded": 25,
+    "n_nonprolif": 25,
+    "nonprolif_below_30": true,
+    "overlap_with_stage4_candidate_C": 40
+  },
+  "down_categories": [
+    {
+      "category": "cilium",
+      "n": 64,
+      "multi_category": 4,
+      "retained_strict": 60,
+      "retained_fdr_same_dir": 64,
+      "median_logFC_main": -1.20265547354545,
+      "median_logFC_purity": -1.22362854837234,
+      "mapped_ensembl": 64,
+      "symbol_fallback": 0,
+      "not_found": 0
+    },
+    {
+      "category": "immune",
+      "n": 28,
+      "multi_category": 0,
+      "retained_strict": 24,
+      "retained_fdr_same_dir": 28,
+      "median_logFC_main": -1.24077817787142,
+      "median_logFC_purity": -1.17911284944135,
+      "mapped_ensembl": 28,
+      "symbol_fallback": 0,
+      "not_found": 0
+    },
+    {
+      "category": "stroma_wnt",
+      "n": 94,
+      "multi_category": 21,
+      "retained_strict": 69,
+      "retained_fdr_same_dir": 94,
+      "median_logFC_main": -1.1720705675952,
+      "median_logFC_purity": -1.1075898041476,
+      "mapped_ensembl": 94,
+      "symbol_fallback": 0,
+      "not_found": 0
+    },
+    {
+      "category": "unclassified",
+      "n": 413,
+      "multi_category": 0,
+      "retained_strict": 323,
+      "retained_fdr_same_dir": 413,
+      "median_logFC_main": -1.16837646703137,
+      "median_logFC_purity": -1.12161267641377,
+      "mapped_ensembl": 402,
+      "symbol_fallback": 1,
+      "not_found": 10
+    },
+    {
+      "category": "vascular",
+      "n": 40,
+      "multi_category": 1,
+      "retained_strict": 26,
+      "retained_fdr_same_dir": 40,
+      "median_logFC_main": -1.14880158887645,
+      "median_logFC_purity": -1.09476122842486,
+      "mapped_ensembl": 40,
+      "symbol_fallback": 0,
+      "not_found": 0
+    }
+  ],
+  "named_genes": [
+    {
+      "Hugo_Symbol": "SNTN",
+      "category": "cilium",
+      "logFC_main": -1.89102880194714,
+      "logFC_purity": -1.94088617672967,
+      "padj_purity": 2.49973356689864e-09,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "DNAH9",
+      "category": "cilium",
+      "logFC_main": -1.78512245955101,
+      "logFC_purity": -1.83989065514932,
+      "padj_purity": 3.69797269986521e-12,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "DNAI1",
+      "category": "cilium",
+      "logFC_main": -1.77620633794737,
+      "logFC_purity": -1.81124624720938,
+      "padj_purity": 6.63509405662407e-09,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "LTF",
+      "category": "immune",
+      "logFC_main": -2.11424254549203,
+      "logFC_purity": -1.99219254521607,
+      "padj_purity": 1.64367574445722e-06,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "CCL21",
+      "category": "immune",
+      "logFC_main": -1.80724628790577,
+      "logFC_purity": -1.3384205444456,
+      "padj_purity": 3.00440103929081e-06,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "SFRP4",
+      "category": "stroma_wnt",
+      "logFC_main": -2.2529329664651,
+      "logFC_purity": -1.8297074687815,
+      "padj_purity": 4.09085422541714e-11,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "OGN",
+      "category": "stroma_wnt",
+      "logFC_main": -1.82458962875524,
+      "logFC_purity": -1.53093380636266,
+      "padj_purity": 5.17152452603714e-09,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "WIF1",
+      "category": "stroma_wnt",
+      "logFC_main": -1.7819794890455,
+      "logFC_purity": -1.97293696660328,
+      "padj_purity": 1.68558588051068e-08,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "EDN3",
+      "category": "unclassified",
+      "logFC_main": -2.55554568160063,
+      "logFC_purity": -2.75797871578827,
+      "padj_purity": 6.87173758440603e-16,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "C20orf85",
+      "category": "unclassified",
+      "logFC_main": -2.3747666847321,
+      "logFC_purity": -2.41258985903193,
+      "padj_purity": 3.38343169959574e-10,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "CDHR4",
+      "category": "unclassified",
+      "logFC_main": -2.23200308503283,
+      "logFC_purity": -2.26349378733051,
+      "padj_purity": 7.50256457734998e-12,
+      "dir_purity": "down"
+    },
+    {
+      "Hugo_Symbol": "GREM2",
+      "category": "unclassified",
+      "logFC_main": -2.00815382222903,
+      "logFC_purity": -2.07576435834584,
+      "padj_purity": 2.36577576167467e-11,
+      "dir_purity": "down"
+    }
+  ],
+  "mapping": {
+    "up": [
+      {
+        "mapping_status": "ensembl",
+        "N": 49
+      },
+      {
+        "mapping_status": "entrez_unmapped",
+        "N": 1
+      }
+    ],
+    "down": [
+      {
+        "mapping_status": "ensembl",
+        "N": 628
+      },
+      {
+        "mapping_status": "not_in_scrna",
+        "N": 6
+      },
+      {
+        "mapping_status": "entrez_unmapped",
+        "N": 4
+      },
+      {
+        "mapping_status": "symbol_fallback",
+        "N": 1
+      }
+    ],
+    "up_failed": [
+      {
+        "Hugo_Symbol": "EPR1",
+        "Entrez_Gene_Id": 8475,
+        "mapping_status": "entrez_unmapped"
+      }
+    ],
+    "down_failed": [
+      {
+        "Hugo_Symbol": "NAPSB",
+        "Entrez_Gene_Id": 256236,
+        "category": "unclassified",
+        "mapping_status": "not_in_scrna"
+      },
+      {
+        "Hugo_Symbol": "ANXA8L2",
+        "Entrez_Gene_Id": 244,
+        "category": "unclassified",
+        "mapping_status": "entrez_unmapped"
+      },
+      {
+        "Hugo_Symbol": "C12orf63",
+        "Entrez_Gene_Id": 374467,
+        "category": "unclassified",
+        "mapping_status": "entrez_unmapped"
+      },
+      {
+        "Hugo_Symbol": "ZNF826",
+        "Entrez_Gene_Id": 664701,
+        "category": "unclassified",
+        "mapping_status": "not_in_scrna"
+      },
+      {
+        "Hugo_Symbol": "C5orf23",
+        "Entrez_Gene_Id": 79614,
+        "category": "unclassified",
+        "mapping_status": "entrez_unmapped"
+      },
+      {
+        "Hugo_Symbol": "CXorf30",
+        "Entrez_Gene_Id": 645090,
+        "category": "unclassified",
+        "mapping_status": "entrez_unmapped"
+      },
+      {
+        "Hugo_Symbol": "MMP23A",
+        "Entrez_Gene_Id": 8511,
+        "category": "unclassified",
+        "mapping_status": "not_in_scrna"
+      },
+      {
+        "Hugo_Symbol": "FLJ13197",
+        "Entrez_Gene_Id": 79667,
+        "category": "unclassified",
+        "mapping_status": "not_in_scrna"
+      },
+      {
+        "Hugo_Symbol": "COL6A4P2",
+        "Entrez_Gene_Id": 646300,
+        "category": "unclassified",
+        "mapping_status": "not_in_scrna"
+      },
+      {
+        "Hugo_Symbol": "C21orf128",
+        "Entrez_Gene_Id": 150147,
+        "category": "unclassified",
+        "mapping_status": "not_in_scrna"
+      }
+    ],
+    "up_symbol_changed": [
+      {
+        "Hugo_Symbol": "ORC1L",
+        "symbol_current": "ORC1"
+      },
+      {
+        "Hugo_Symbol": "C1orf135",
+        "symbol_current": "AUNIP"
+      },
+      {
+        "Hugo_Symbol": "GSG2",
+        "symbol_current": "HASPIN"
+      },
+      {
+        "Hugo_Symbol": "FAM64A",
+        "symbol_current": "PIMREG"
+      },
+      {
+        "Hugo_Symbol": "SGOL1",
+        "symbol_current": "SGO1"
+      }
+    ]
+  }
+}

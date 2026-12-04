@@ -1,0 +1,156 @@
+List of 5
+ $ purity_model_n                 : int 501
+ $ purity_model_excluded_no_purity: num 5
+ $ tirosh                         :List of 6
+  ..$ source                    : chr "Seurat 5.5.1 cc.genes / cc.genes.updated.2019 (doc source doi:10.1126/science.aad0501)"
+  ..$ n_S                       : int 43
+  ..$ n_G2M                     : int 54
+  ..$ n_symbols_union           : int 103
+  ..$ n_symbols_mapped_to_entrez: int 100
+  ..$ unmapped_symbols          : chr [1:3] "MLF1IP" "FAM64A" "HN1"
+ $ scrna_features                 :List of 2
+  ..$ n                : int 33538
+  ..$ ensembl_prefix_ok: logi TRUE
+ $ up_signature                   :List of 10
+  ..$ model                          : chr "sens_continuous_plus_subtype"
+  ..$ n_candidates                   : int 110
+  ..$ N                              : int 50
+  ..$ logFC_range                    : num [1:2] 0.562 0.768
+  ..$ n_hallmark_E2F_G2M             : int 20
+  ..$ n_tirosh                       : int 16
+  ..$ n_excluded                     : int 25
+  ..$ n_nonprolif                    : int 25
+  ..$ nonprolif_below_30             : logi TRUE
+  ..$ overlap_with_stage4_candidate_C: int 40
+   shared_up shared_down main_down_lost_in_purity
+       <int>       <int>                    <int>
+1:         4         502                      137
+   main_down_lost_but_FDR05_same_direction new_in_purity opposite
+                                     <int>         <int>    <int>
+1:                                     137            51        0
+       n FDR05    up  down
+   <num> <int> <int> <int>
+1:   506  9042     4   639
+2:   501  8777     9   548
+logFC r all: 0.9838442  main-sig: 0.9364608  median ratio: 0.9509465 
+       category     n multi_category retained_strict retained_fdr_same_dir
+         <char> <int>          <int>           <int>                 <int>
+1:       cilium    64              4              60                    64
+2:       immune    28              0              24                    28
+3:   stroma_wnt    94             21              69                    94
+4: unclassified   413              0             323                   413
+5:     vascular    40              1              26                    40
+   median_logFC_main median_logFC_purity mapped_ensembl symbol_fallback
+               <num>               <num>          <int>           <int>
+1:         -1.202655           -1.223629             64               0
+2:         -1.240778           -1.179113             28               0
+3:         -1.172071           -1.107590             94               0
+4:         -1.168376           -1.121613            402               1
+5:         -1.148802           -1.094761             40               0
+   not_found
+       <int>
+1:         0
+2:         0
+3:         0
+4:        10
+5:         0
+    Hugo_Symbol     category logFC_main logFC_purity  padj_purity dir_purity
+         <char>       <char>      <num>        <num>        <num>     <char>
+ 1:        SNTN       cilium  -1.891029    -1.940886 2.499734e-09       down
+ 2:       DNAH9       cilium  -1.785122    -1.839891 3.697973e-12       down
+ 3:       DNAI1       cilium  -1.776206    -1.811246 6.635094e-09       down
+ 4:         LTF       immune  -2.114243    -1.992193 1.643676e-06       down
+ 5:       CCL21       immune  -1.807246    -1.338421 3.004401e-06       down
+ 6:       SFRP4   stroma_wnt  -2.252933    -1.829707 4.090854e-11       down
+ 7:         OGN   stroma_wnt  -1.824590    -1.530934 5.171525e-09       down
+ 8:        WIF1   stroma_wnt  -1.781979    -1.972937 1.685586e-08       down
+ 9:        EDN3 unclassified  -2.555546    -2.757979 6.871738e-16       down
+10:    C20orf85 unclassified  -2.374767    -2.412590 3.383432e-10       down
+11:       CDHR4 unclassified  -2.232003    -2.263494 7.502565e-12       down
+12:       GREM2 unclassified  -2.008154    -2.075764 2.365776e-11       down
+    mapping_status     N
+            <char> <int>
+1:         ensembl    49
+2: entrez_unmapped     1
+    mapping_status     N
+            <char> <int>
+1:         ensembl   628
+2:    not_in_scrna     6
+3: entrez_unmapped     4
+4: symbol_fallback     1
+   Hugo_Symbol Entrez_Gene_Id  mapping_status
+        <char>          <int>          <char>
+1:        EPR1           8475 entrez_unmapped
+    Hugo_Symbol Entrez_Gene_Id     category  mapping_status
+         <char>          <int>       <char>          <char>
+ 1:       NAPSB         256236 unclassified    not_in_scrna
+ 2:     ANXA8L2            244 unclassified entrez_unmapped
+ 3:    C12orf63         374467 unclassified entrez_unmapped
+ 4:      ZNF826         664701 unclassified    not_in_scrna
+ 5:     C5orf23          79614 unclassified entrez_unmapped
+ 6:     CXorf30         645090 unclassified entrez_unmapped
+ 7:      MMP23A           8511 unclassified    not_in_scrna
+ 8:    FLJ13197          79667 unclassified    not_in_scrna
+ 9:    COL6A4P2         646300 unclassified    not_in_scrna
+10:   C21orf128         150147 unclassified    not_in_scrna
+   Hugo_Symbol symbol_current
+        <char>         <char>
+1:       ORC1L           ORC1
+2:    C1orf135          AUNIP
+3:        GSG2         HASPIN
+4:      FAM64A         PIMREG
+5:       SGOL1           SGO1
+     rank Hugo_Symbol logFC_perSD in_hallmark_E2F_G2M in_tirosh_cc
+    <int>      <char>       <num>              <lgcl>       <lgcl>
+ 1:     1       ACTL8        0.77               FALSE        FALSE
+ 2:     2       MCM10        0.69               FALSE        FALSE
+ 3:     3         PBK        0.68                TRUE        FALSE
+ 4:     4        EPR1        0.68               FALSE        FALSE
+ 5:     5       DHRS2        0.67               FALSE        FALSE
+ 6:     6       CDCA5        0.67               FALSE        FALSE
+ 7:     7        OIP5        0.66               FALSE        FALSE
+ 8:     8       TNNT1        0.65               FALSE        FALSE
+ 9:     9        TERT        0.65               FALSE        FALSE
+10:    10      FAM83D        0.65               FALSE        FALSE
+11:    11       MYBL2        0.65                TRUE        FALSE
+12:    12       ESCO2        0.65               FALSE        FALSE
+13:    13      DLGAP5        0.64                TRUE         TRUE
+14:    14        EXO1        0.64                TRUE         TRUE
+15:    15       CDCA2        0.64               FALSE         TRUE
+16:    16       KIF2C        0.63                TRUE         TRUE
+17:    17        RRM2        0.63                TRUE         TRUE
+18:    18       ORC1L        0.62               FALSE        FALSE
+19:    19        GLDC        0.62               FALSE        FALSE
+20:    20      DEPDC1        0.62                TRUE        FALSE
+21:    21       CLSPN        0.61               FALSE         TRUE
+22:    22       CDKN3        0.61                TRUE        FALSE
+23:    23        MELK        0.61                TRUE        FALSE
+24:    24       CDC45        0.61                TRUE         TRUE
+25:    25      MAD2L1        0.60                TRUE        FALSE
+26:    26     DEPDC1B        0.60               FALSE        FALSE
+27:    27       BIRC5        0.60                TRUE         TRUE
+28:    28       RAD51        0.60               FALSE         TRUE
+29:    29       DUSP9        0.59               FALSE        FALSE
+30:    30       KLRG2        0.59               FALSE        FALSE
+31:    31    C1orf135        0.59               FALSE        FALSE
+32:    32       CCNB2        0.59                TRUE         TRUE
+33:    33        GSG2        0.59               FALSE        FALSE
+34:    34       GINS2        0.59                TRUE         TRUE
+35:    35        MT1A        0.58               FALSE        FALSE
+36:    36      FAM64A        0.58               FALSE         TRUE
+37:    37       SPC24        0.58                TRUE        FALSE
+38:    38         NMU        0.58               FALSE        FALSE
+39:    39       CENPA        0.58                TRUE         TRUE
+40:    40       NEIL3        0.58               FALSE        FALSE
+41:    41       SGOL1        0.58               FALSE        FALSE
+42:    42        NUF2        0.58               FALSE         TRUE
+43:    43        E2F2        0.57                TRUE        FALSE
+44:    44         CBS        0.57               FALSE        FALSE
+45:    45      CKMT1A        0.57               FALSE        FALSE
+46:    46        TPX2        0.56                TRUE         TRUE
+47:    47       CDC20        0.56                TRUE         TRUE
+48:    48        MND1        0.56               FALSE        FALSE
+49:    49        RDM1        0.56               FALSE        FALSE
+50:    50        PLK1        0.56                TRUE        FALSE
+     rank Hugo_Symbol logFC_perSD in_hallmark_E2F_G2M in_tirosh_cc
+    <int>      <char>       <num>              <lgcl>       <lgcl>

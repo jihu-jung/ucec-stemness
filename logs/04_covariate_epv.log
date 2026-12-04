@@ -1,0 +1,21 @@
+     var1      var2   n  cramers_v
+  subtype histology 507      0.480
+  subtype    grade4 507      0.326
+histology    grade4 527      0.356
+  subtype    stage4 507      0.199
+histology    stage4 527      0.226
+   grade4    stage4 527      0.188
+                                 option endpoint  df  n_complete  events   EPV
+A0 원안: mRNAsi+age+stage4+grade4+subtype      PFI  11         503     113  10.3
+A0 원안: mRNAsi+age+stage4+grade4+subtype       OS  11         503      82   7.5
+ A 권장: mRNAsi+age+stage4+grade2+subtype      PFI   9         503     113  12.6
+ A 권장: mRNAsi+age+stage4+grade2+subtype       OS   9         503      82   9.1
+    B: mRNAsi+age+stage3+grade2+subtype      PFI   8         503     113  14.1
+    B: mRNAsi+age+stage3+grade2+subtype       OS   8         503      82  10.2
+   C: mRNAsi+age+stage4+subtype (등급 제외)      PFI   8         503     113  14.1
+   C: mRNAsi+age+stage4+subtype (등급 제외)       OS   8         503      82  10.2
+                         M1 단변량: mRNAsi      PFI   1         525     119 119.0
+                         M1 단변량: mRNAsi       OS   1         525      87  87.0
+subtype별 PFI 사건(survival, subtype 비결측): {'UCEC_CN_HIGH': {'size': 163, 'sum': 65.0}, 'UCEC_CN_LOW': {'size': 146, 'sum': 20.0}, 'UCEC_MSI': {'size': 147, 'sum': 25.0}, 'UCEC_POLE': {'size': 49, 'sum': 3.0}}
+stage4별 PFI: {'I': {'size': 326, 'sum': 48.0}, 'II': {'size': 50, 'sum': 8.0}, 'III': {'size': 120, 'sum': 43.0}, 'IV': {'size': 29, 'sum': 20.0}}
+grade4별 PFI: {'G1': {'size': 97, 'sum': 9.0}, 'G2': {'size': 118, 'sum': 19.0}, 'G3': {'size': 299, 'sum': 86.0}, 'High Grade': {'size': 11, 'sum': 5.0}}

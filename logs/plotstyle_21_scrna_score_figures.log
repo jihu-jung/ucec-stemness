@@ -1,0 +1,64 @@
+scores layout check: found {'overlaps': [('0.00', '−0.04'), ('0.02', '−0.04'), ('0.02', '−0.02'), ('−0.02', '−0.01'), ('0.02', '−0.25'), ('0.4', '−0.2'), ('0.1', '−0.1'), ('0.1', '−0.1')]}
+det layout check: nothing found
+                  up_all50  up_nonprolif25  n_cells
+patient  cycling                                   
+Patient1 G1         -0.006          -0.006      375
+         S/G2M       0.129           0.058       30
+Patient2 G1         -0.010          -0.011      648
+         S/G2M      -0.002          -0.010       40
+Patient3 G1         -0.012          -0.014     1950
+         S/G2M       0.117           0.049      562
+Patient4 G1         -0.012          -0.010     1300
+         S/G2M       0.079           0.032      143
+Patient5 G1         -0.009          -0.011      397
+         S/G2M       0.087           0.039       22
+         Epithelial (cycling, cl.20)  Epithelial (other)  Ciliated epithelial  Fibroblast/stromal    np_
+ACTL8                           0.01                0.00                 0.00                0.00  False
+MCM10                           0.38                0.02                 0.01                0.00  False
+PBK                             0.56                0.01                 0.01                0.00   True
+DHRS2                           0.02                0.01                 0.04                0.00  False
+CDCA5                           0.55                0.02                 0.01                0.00  False
+OIP5                            0.30                0.01                 0.01                0.00  False
+TNNT1                           0.04                0.05                 0.18                0.00  False
+TERT                            0.01                0.00                 0.00                0.00  False
+FAM83D                          0.33                0.02                 0.04                0.01  False
+MYBL2                           0.59                0.03                 0.01                0.00   True
+ESCO2                           0.57                0.01                 0.02                0.00  False
+DLGAP5                          0.39                0.00                 0.02                0.00   True
+EXO1                            0.24                0.01                 0.00                0.00   True
+CDCA2                           0.33                0.01                 0.01                0.00   True
+KIF2C                           0.44                0.01                 0.01                0.00   True
+RRM2                            0.55                0.02                 0.01                0.01   True
+ORC1                            0.14                0.01                 0.01                0.00  False
+GLDC                            0.02                0.02                 0.02                0.00  False
+DEPDC1                          0.37                0.01                 0.02                0.00   True
+CLSPN                           0.55                0.02                 0.02                0.01   True
+CDKN3                           0.61                0.02                 0.03                0.01   True
+MELK                            0.52                0.02                 0.03                0.00   True
+CDC45                           0.37                0.02                 0.01                0.00   True
+MAD2L1                          0.80                0.09                 0.26                0.02   True
+DEPDC1B                         0.26                0.02                 0.01                0.00  False
+BIRC5                           0.68                0.03                 0.01                0.00   True
+RAD51                           0.04                0.00                 0.00                0.00   True
+DUSP9                           0.03                0.01                 0.01                0.00  False
+KLRG2                           0.01                0.00                 0.00                0.00  False
+AUNIP                           0.20                0.01                 0.01                0.00  False
+CCNB2                           0.58                0.03                 0.04                0.00   True
+HASPIN                          0.14                0.00                 0.00                0.00  False
+GINS2                           0.43                0.07                 0.04                0.01   True
+MT1A                            0.07                0.02                 0.02                0.06  False
+PIMREG                          0.31                0.00                 0.01                0.00   True
+SPC24                           0.29                0.01                 0.02                0.00   True
+NMU                             0.25                0.03                 0.05                0.00  False
+CENPA                           0.47                0.04                 0.02                0.01   True
+NEIL3                           0.22                0.00                 0.00                0.00  False
+SGO1                            0.55                0.02                 0.03                0.00  False
+NUF2                            0.58                0.02                 0.02                0.00   True
+E2F2                            0.13                0.00                 0.00                0.00   True
+CBS                             0.02                0.01                 0.00                0.00  False
+CKMT1A                          0.08                0.03                 0.10                0.00  False
+TPX2                            0.71                0.04                 0.05                0.00   True
+CDC20                           0.55                0.03                 0.06                0.00   True
+MND1                            0.61                0.04                 0.02                0.00  False
+RDM1                            0.08                0.00                 0.01                0.00  False
+PLK1                            0.38                0.04                 0.04                0.01   True

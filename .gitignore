@@ -1,0 +1,63 @@
+# ucec-stemness .gitignore
+
+# ---- 원본·중간 데이터 (README의 데이터 받기 절차로 다시 받음) ----
+data/raw/**
+data/processed/
+data/interim/
+data/genesets/
+# 원본 체크섬과 출처 메모(SOURCE.md 등)는 공개 (데이터 아님)
+!data/raw/
+!data/raw/**/
+!data/raw/md5sums_raw.txt
+!data/raw/md5sums_raw.devicepaths.txt
+!data/raw/**/SOURCE.md
+!data/raw/tcga/PENDING_MANUAL_DOWNLOADS.md
+
+# ---- 대용량 분석 객체 (50MB 이상이 될 수 있는 형식) ----
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+*.rds
+*.RData
+*.rda
+*.mtx
+*.mtx.gz
+*.tar.bz2
+*.zip
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- R ----
+.Rhistory
+.Rproj.user/
+
+# ---- 임시 파일 ----
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+~$*
+.~lock.*#
+reports/.manuscript_docx_input.md
+
+# ---- OS ----
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+._*
+
+# ---- 백업·확인용 파일 (로컬 보관, 저장소 제외) ----
+*_v1*
+*_v2*
+*_prestyle*
+*_prerepro*
+*_preapproval*
+reports/manuscript_final_render_check.pdf

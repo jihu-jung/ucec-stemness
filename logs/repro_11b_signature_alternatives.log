@@ -1,0 +1,21 @@
+List of 6
+ $ n_up_FDR05_any_lfc: int 2714
+ $ n_up_FDR05_lfc0.5 : int 315
+ $ n_up_FDR05_lfc1   : int 4
+ $ n_down_FDR05_lfc1 : int 639
+ $ B_tRank           :List of 6
+  ..$ n_candidates: int 2714
+  ..$ N           : int 50
+  ..$ n_E2F_G2M   : int 29
+  ..$ n_nonprolif : int 21
+  ..$ logFC_range : num [1:2] 0.429 0.99
+  ..$ t_range     : num [1:2] 10.2 13.6
+ $ C_lfc0.5          :List of 6
+  ..$ n_candidates: int 315
+  ..$ N           : int 50
+  ..$ n_E2F_G2M   : int 19
+  ..$ n_nonprolif : int 31
+  ..$ logFC_range : num [1:2] 0.841 1.481
+  ..$ t_range     : num [1:2] 3.65 13.58
+B_tRank : KIF2C* CCNB1 AURKA* CDCA5 RAD51 ORC1L CCNB2* TPX2* C15orf23 RRM2* FEN1 GINS2* C1orf135 OIP5 NCAPG CCNA2* CDC20* CDCA8* MCM10 RFC4 RAD54L* E2F2* UMPS CDC6* CDC45* MYBL2* PLK1* SPAG5* EXOSC2 DKC1* RACGAP1* MRPL37 GMNN MCM6* CDCA3* ZWINT PSRC1 CDC25A* PPIL5 CDCA2 KIF4A* EXO1* CDC25C UBE2T* GRPEL1 CDKN3* CENPA* CSE1L* CHEK1* CCNF* 
+C_lfc05 : TNNT1 CBS ACTL8 UCHL1 MCM10 CDCA5 RRM2* KIF2C* BARX1 DDC OIP5 PBK* MYBL2* YBX2 ORC1L FAM83D CDC45* DHRS2 EPR1 NMU RAD51 GSG2 SPC24* GINS2* CDCA2 DEPDC1* TEX19 KLC3 GLDC BIRC5* C1orf135 DUSP9 FAM64A TERT ESCO2 E2F2* DLGAP5* MAD2L1* CDKN3* EXO1* CCNB2* CDC20* AURKA* DEPDC1B MELK* TMEM171 PTTG1* NEIL3 CKMT1A NCAPG 

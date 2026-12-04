@@ -1,0 +1,24 @@
+{
+  "n_samples": 506,
+  "n_High": 253,
+  "n_Low": 253,
+  "n_subtype_missing_excluded": 20,
+  "rows_input": 20531,
+  "rows_after_hugo_missing": 20518,
+  "duplicated_hugo_rows_relabelled": 14,
+  "rows_dropped_NaN": 3017,
+  "negative_values_set_to_0": 168626,
+  "exact_duplicate_rows_dropped": 4,
+  "filter_rule": "log2(x+1) >= 1 in >= 253 samples (smaller group size)",
+  "genes_before_filter": 17497,
+  "genes_tested": 16775,
+  "gsea_ranked_genes": 16760,
+  "signature": {
+    "n_candidates_up": 4,
+    "N": 4,
+    "n_E2F_G2M_removed": 0,
+    "n_nonprolif": 4,
+    "logFC_min_in_top50": 1.01450310268427
+  },
+  "logFC_correlation_main_vs_unadjusted": 0.937323537739026
+}
