@@ -1,7 +1,7 @@
 """26 — reports/manuscript.md + reports/supplementary.md(27 생성) → reports/manuscript_final.docx (그림 삽입). 실행: 프로젝트 루트
 - pandoc 3.1 (md → docx) 후 python-docx로 서식: A4, 여백 2.5 cm, 본문 11 pt 맑은 고딕, 줄간격 1.5, 쪽 번호, 표 테두리
 - 그림: '그림 설명' 절의 각 Fig 설명 앞에 해당 PNG 삽입 (폭 16 cm)
-- '그림 설명', '표', Table 2, '참고문헌', 부록, '보충 표'는 새 쪽에서 시작 (page_break_before)
+- '그림 설명', '표', Table 2, '자료 및 코드 가용성', '참고문헌', 부록, '보충 표'는 새 쪽에서 시작 (page_break_before)
 - 부록: 참고문헌 뒤에 붙임, 보충 표는 8 pt"""
 import re, subprocess, os
 from docx import Document
@@ -106,12 +106,15 @@ for tb in d.tables:
                 for p in c.paragraphs: p.paragraph_format.keep_with_next = True
 # 새 쪽에서 시작: 그림 설명, 표, Table 2, 참고문헌 (빈 쪽이 생기지 않게 page_break_before 사용)
 for p in d.paragraphs:
-    if p.text.strip() in ("그림 설명", "표", "참고문헌", "보충 표") or p.text.startswith(("Table 2.", "부록: 보충 자료")):
+    if p.text.strip() in ("그림 설명", "표", "참고문헌", "보충 표", "자료 및 코드 가용성") or p.text.startswith(("Table 2.", "부록: 보충 자료")):
         p.paragraph_format.page_break_before = True
 # 긴 영문 토큰이 있는 문단과 참고문헌 목록은 왼쪽 정렬
 refs = False
 for p in d.paragraphs:
     if p.text.strip() == "참고문헌": refs = True
     if refs or any(len(w) > 28 for w in p.text.split()): p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+# 끝 절 제목이 모두 같은 제목 스타일인지 확인 (자료 및 코드 가용성 = 생성형 AI 활용 명시 = 참고문헌)
+hs = {p.text.strip(): p.style.name for p in d.paragraphs if p.text.strip() in ("자료 및 코드 가용성", "생성형 AI 활용 명시", "참고문헌")}
+assert len(hs) == 3 and len(set(hs.values())) == 1, hs
 d.save(OUT)
 print("saved", OUT)

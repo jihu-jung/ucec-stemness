@@ -85,4 +85,4 @@
 4. `python src/python/25_manuscript_number_check.py` — 원고 수치 대조 → `reports/manuscript_number_check.csv`
 5. `python src/python/27_supplementary.py` — 보충 자료 부록 → `reports/supplementary.md`, `reports/Supplementary_Tables_full.xlsx`
 6. `python src/python/26_build_docx.py` — Word 변환 (본문 + 부록, pandoc + python-docx) → `reports/manuscript_final.docx`
-- 원고: `reports/manuscript.md` (최종판. 이전 판 `manuscript_v1.md`·`manuscript_v2.md`는 저장소에는 포함하지 않음), 문헌 확인 기록 `docs/literature_notes.md`
+- 원고: `reports/manuscript.md` (최종판. 이전 판 `manuscript_v1.md`·`manuscript_v2.md`·`manuscript_v3.md`는 저장소에는 포함하지 않음), 문헌 확인 기록 `docs/literature_notes.md`

@@ -57,6 +57,7 @@ desktop.ini
 # ---- 백업·확인용 파일 (로컬 보관, 저장소 제외) ----
 *_v1*
 *_v2*
+*_v3*
 *_prestyle*
 *_prerepro*
 *_preapproval*

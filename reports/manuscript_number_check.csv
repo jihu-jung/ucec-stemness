@@ -6,7 +6,7 @@ median_cut,중앙값(0.394),cohort_summary.json,중앙값(0.394),True,True,일�
 n_surv,"524명(PFI 사건 119, OS 사건 87)",cohort_summary.json,"524명(PFI 사건 119, OS 사건 87)",True,True,일치
 n_mv,"502명(PFI 사건 113, OS 사건 82)",cohort_summary.json,"502명(PFI 사건 113, OS 사건 82)",True,True,일치
 n_rq1,506명을 사용,stage2_summary.json,506명을 사용,True,True,일치
-n_purity,"(주 분석 513명, 생존 511명, 다변량 497명)",cohort_summary.json,"(주 분석 513명, 생존 511명, 다변량 497명)",True,True,일치
+n_purity,"(주 분석 513명, 생존 511명, 다변량 497명, 차등발현 501명)","cohort_summary.json, stage5prep_summary.json","(주 분석 513명, 생존 511명, 다변량 497명, 차등발현 501명)",True,True,일치
 mv_excl,분자아형 결측 20명과 나이 결측 2명,analysis_dataset.csv,분자아형 결측 20명과 나이 결측 2명,True,True,일치
 epv,사건/모수 12.6,cohort_summary.json,사건/모수 12.6,True,True,일치
 epv_os,사건/모수가 9.1,cohort_summary.json,사건/모수가 9.1,True,True,일치
@@ -81,7 +81,7 @@ sig_cand,110개 중 log2FC 상위 50개,stage5prep_summary.json,110개 중 log2F
 sig_np,제외한 25개,stage5prep_summary.json,제외한 25개,True,True,일치
 sig_max,최대 0.77,stage5prep_summary.json,최대 0.77,True,True,일치
 unclass,639개 중 413개가 미분류,signature_down_all_classified.csv,639개 중 413개가 미분류,True,True,일치
-sc_flow,"36,227개 바코드 중 표본별 QC 후 33,077개, doublet 542개(표본별 1.0–2.3%)를 제거한 뒤 32,535개 세포와 27,247개 유전자","stage5_qc_filter_steps.csv, stage5_qc_summary.json","36,227개 바코드 중 표본별 QC 후 33,077개, doublet 542개(표본별 1.0–2.3%)를 제거한 뒤 32,535개 세포와 27,247개 유전자",True,True,일치
+sc_flow,"36,227개 바코드 중 표본별 QC 후 33,077개가 남았고, doublet 542개(표본별 1.0–2.3%)를 추가로 제거해 32,535개 세포와 27,247개 유전자","stage5_qc_filter_steps.csv, stage5_qc_summary.json","36,227개 바코드 중 표본별 QC 후 33,077개가 남았고, doublet 542개(표본별 1.0–2.3%)를 추가로 제거해 32,535개 세포와 27,247개 유전자",True,True,일치
 sc_mt,표본별 상한 12.4–21.9%,stage5_qc_filter_steps.csv,표본별 상한 12.4–21.9%,True,True,일치
 sc_thr,"(0.255, 0.263)",stage5_qc_filter_steps.csv,"(0.255, 0.263)",True,True,일치
 sc_thr_fail,0.55–0.60,stage5_qc_filter_steps.csv,0.55–0.60,True,True,일치
@@ -137,3 +137,13 @@ vif,VIF 약 2.1,stage3_summary.json,VIF 약 2.1,True,True,일치
 ph_os_s3,III기 Schoenfeld p = 0.018,stage3_ph_tests.csv,III기 Schoenfeld p = 0.018,True,True,일치
 ph_alt,"병기를 층화한 OS 모형(HR 0.97, 0.75–1.27)",stage3_cox_results.csv,"병기를 층화한 OS 모형(HR 0.97, 0.75–1.27)",True,True,일치
 epr1,"*EPR1* 1개가 빠져 상향 49개, 비증식 24개",stage5_module_score_settings.json,"*EPR1* 1개가 빠져 상향 49개, 비증식 24개",True,True,일치
+cont_thr_up,만족한 110개,stage4_de_sens_continuous_plus_subtype.csv (FDR<0.05 & logFC/SD≥0.5 재계산),만족한 110개,True,True,일치
+cont_thr_counts,"상향 110 / 하향 1,270 (stage4_de_counts.csv)",stage4_de_sens_continuous_plus_subtype.csv (FDR<0.05 & |logFC/SD|≥0.5 재계산),"상향 110 / 하향 1,270 (stage4_de_counts.csv)",True,True,일치
+pur_de_n,순도 보정 모형(완전 사례 501명),stage5prep_summary.json,순도 보정 모형(완전 사례 501명),True,True,일치
+sd_cox,1 SD(0.090) 단위,cohort_summary.json (09 스크립트가 주 분석 SD로 표준화),1 SD(0.090) 단위,True,True,일치
+pair_diff,차이가 확인된 아형 쌍의 중앙값 차이(0.04–0.10),rq1_pairwise_main.csv (BH p<0.05 쌍),차이가 확인된 아형 쌍의 중앙값 차이(0.04–0.10),True,True,일치
+ph_os_s3_txt,FIGO III기 항이 비례위험 가정을 위반하였으나(Schoenfeld p = 0.018),stage3_ph_tests.csv,FIGO III기 항이 비례위험 가정을 위반하였으나(Schoenfeld p = 0.018),True,True,일치
+ph_alt_txt,병기로 층화한 모형에서도 HR은 0.97(0.75–1.27),stage3_cox_results.csv,병기로 층화한 모형에서도 HR은 0.97(0.75–1.27),True,True,일치
+c20_patients,분열 상피 군집 347세포 중 319개(91.9%)는 P3(236개)와 P4(83개)에서 나왔다,results/scrna/stage5_cell_annotation.csv.gz (leiden_r1 = 20),분열 상피 군집 347세포 중 319개(91.9%)는 P3(236개)와 P4(83개)에서 나왔다,True,True,일치
+c20_lim,분열 상피 세포는 주로 2명에게서 나왔다,results/scrna/stage5_cell_annotation.csv.gz,분열 상피 세포는 주로 2명에게서 나왔다,True,True,일치
+neg_zero,"음수 값(168,626개 원소)은 0으로",stage4_summary.json,"음수 값(168,626개 원소)은 0으로",True,True,일치

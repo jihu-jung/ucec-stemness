@@ -1,4 +1,4 @@
-"""25 — 원고 수치 대조: reports/manuscript.md에 적힌 수치를 결과 파일에서 다시 계산해 같은지 확인
+"""25 — 원고 수치 대조 (v4: 검토 반영 수치 추가): reports/manuscript.md에 적힌 수치를 결과 파일에서 다시 계산해 같은지 확인
 각 항목: (id, 원고에 적힌 문자열, 출처 파일, 결과 파일에서 계산한 값을 원고와 같은 형식으로 만든 문자열)
 판정: (1) 원고에 그 문자열이 실제로 있는지, (2) 결과 파일에서 만든 문자열과 같은지
 출력: reports/manuscript_number_check.csv"""
@@ -47,7 +47,7 @@ add("median_cut", "중앙값(0.394)", "cohort_summary.json", f"중앙값({cs['st
 add("n_surv", "524명(PFI 사건 119, OS 사건 87)", "cohort_summary.json", f"{cs['n']['survival']}명(PFI 사건 {cs['events']['PFI_survival']}, OS 사건 {cs['events']['OS_survival']})")
 add("n_mv", "502명(PFI 사건 113, OS 사건 82)", "cohort_summary.json", f"{cs['n']['survival_multivariable_A']}명(PFI 사건 {cs['events']['PFI_multivariable_A']}, OS 사건 {cs['events']['OS_multivariable_A']})")
 add("n_rq1", "506명을 사용", "stage2_summary.json", f"{s2['rq1_main']['n']}명을 사용")
-add("n_purity", "(주 분석 513명, 생존 511명, 다변량 497명)", "cohort_summary.json", f"(주 분석 {cs['n']['purity_adjusted']}명, 생존 {cs['n']['purity_adjusted_survival']}명, 다변량 {cs['n']['purity_adjusted_survival_multivariable_A']}명)")
+add("n_purity", "(주 분석 513명, 생존 511명, 다변량 497명, 차등발현 501명)", "cohort_summary.json, stage5prep_summary.json", f"(주 분석 {cs['n']['purity_adjusted']}명, 생존 {cs['n']['purity_adjusted_survival']}명, 다변량 {cs['n']['purity_adjusted_survival_multivariable_A']}명, 차등발현 {s5p['purity_vs_main']['purity']['n']}명)")
 s_ = ds[ds.in_survival & ~ds.in_survival_multivariable_A]
 add("mv_excl", "분자아형 결측 20명과 나이 결측 2명", "analysis_dataset.csv", f"분자아형 결측 {s_.subtype.isna().sum()}명과 나이 결측 {s_.age.isna().sum()}명")
 add("epv", "사건/모수 12.6", "cohort_summary.json", f"사건/모수 {cs['EPV_multivariable_A']['PFI']}")
@@ -139,8 +139,8 @@ add("sig_np", "제외한 25개", "stage5prep_summary.json", f"제외한 {s5p['up
 add("sig_max", "최대 0.77", "stage5prep_summary.json", f"최대 {s5p['up_signature']['logFC_range'][1]:.2f}")
 add("unclass", "639개 중 413개가 미분류", "signature_down_all_classified.csv", f"639개 중 {(pd.read_csv(f'{T}/signature_down_all_classified.csv').category=='unclassified').sum()}개가 미분류")
 # scRNA
-add("sc_flow", "36,227개 바코드 중 표본별 QC 후 33,077개, doublet 542개(표본별 1.0–2.3%)를 제거한 뒤 32,535개 세포와 27,247개 유전자", "stage5_qc_filter_steps.csv, stage5_qc_summary.json",
-    f"{qc.n_input.sum():,}개 바코드 중 표본별 QC 후 {qc.n_after_qc.sum():,}개, doublet {qc.removed_doublet.sum()}개(표본별 {qc.doublet_rate_pct.min():.1f}–{qc.doublet_rate_pct.max():.1f}%)를 제거한 뒤 {qs['n_cells_final']:,}개 세포와 {qs['n_genes_final']:,}개 유전자")
+add("sc_flow", "36,227개 바코드 중 표본별 QC 후 33,077개가 남았고, doublet 542개(표본별 1.0–2.3%)를 추가로 제거해 32,535개 세포와 27,247개 유전자", "stage5_qc_filter_steps.csv, stage5_qc_summary.json",
+    f"{qc.n_input.sum():,}개 바코드 중 표본별 QC 후 {qc.n_after_qc.sum():,}개가 남았고, doublet {qc.removed_doublet.sum()}개(표본별 {qc.doublet_rate_pct.min():.1f}–{qc.doublet_rate_pct.max():.1f}%)를 추가로 제거해 {qs['n_cells_final']:,}개 세포와 {qs['n_genes_final']:,}개 유전자")
 add("sc_mt", "표본별 상한 12.4–21.9%", "stage5_qc_filter_steps.csv", f"표본별 상한 {qc.max_pct_mt.min():.1f}–{qc.max_pct_mt.max():.1f}%")
 add("sc_thr", "(0.255, 0.263)", "stage5_qc_filter_steps.csv", "({:.3f}, {:.3f})".format(*sorted(qc.scrublet_auto_threshold)[:2]))
 add("sc_thr_fail", "0.55–0.60", "stage5_qc_filter_steps.csv", f"{sorted(qc.scrublet_auto_threshold)[2]:.2f}–{sorted(qc.scrublet_auto_threshold)[4]:.2f}")
@@ -212,8 +212,30 @@ add("ph_alt", "병기를 층화한 OS 모형(HR 0.97, 0.75–1.27)", "stage3_cox
 add("epr1", "*EPR1* 1개가 빠져 상향 49개, 비증식 24개", "stage5_module_score_settings.json",
     f"*{ms['genes']['up_all50']['dropped_not_mapped'][0]}* {len(ms['genes']['up_all50']['dropped_not_mapped'])}개가 빠져 상향 {ms['genes']['up_all50']['n_used']}개, 비증식 {ms['genes']['up_nonprolif25']['n_used']}개")
 
+# v4 추가 수치 (최종 검토 반영)
+dcont = pd.read_csv(f"{T}/stage4_de_sens_continuous_plus_subtype.csv")
+u5 = int(((dcont["adj.P.Val"] < 0.05) & (dcont.logFC >= 0.5)).sum()); d5 = int(((dcont["adj.P.Val"] < 0.05) & (dcont.logFC <= -0.5)).sum())
+add("cont_thr_up", "만족한 110개", "stage4_de_sens_continuous_plus_subtype.csv (FDR<0.05 & logFC/SD≥0.5 재계산)", f"만족한 {u5}개")
+add("cont_thr_counts", "상향 110 / 하향 1,270 (stage4_de_counts.csv)", "stage4_de_sens_continuous_plus_subtype.csv (FDR<0.05 & |logFC/SD|≥0.5 재계산)",
+    f"상향 {u5} / 하향 {d5:,} (stage4_de_counts.csv)" if (u5, d5) == (int(cnt.loc['sens_continuous_plus_subtype','sig_up']), int(cnt.loc['sens_continuous_plus_subtype','sig_down'])) else "개수 불일치")
+add("pur_de_n", "순도 보정 모형(완전 사례 501명)", "stage5prep_summary.json", f"순도 보정 모형(완전 사례 {s5p['purity_vs_main']['purity']['n']}명)")
+add("sd_cox", "1 SD(0.090) 단위", "cohort_summary.json (09 스크립트가 주 분석 SD로 표준화)", f"1 SD({cs['stemness_sd_main']:.3f}) 단위")
+sigp = pw[pw.p_BH < 0.05].median_diff_group2_minus_group1.abs()
+add("pair_diff", "차이가 확인된 아형 쌍의 중앙값 차이(0.04–0.10)", "rq1_pairwise_main.csv (BH p<0.05 쌍)", f"차이가 확인된 아형 쌍의 중앙값 차이({sigp.min():.2f}–{sigp.max():.2f})")
+add("ph_os_s3_txt", "FIGO III기 항이 비례위험 가정을 위반하였으나(Schoenfeld p = 0.018)", "stage3_ph_tests.csv",
+    f"FIGO III기 항이 비례위험 가정을 위반하였으나(Schoenfeld p = {ph[(ph.endpoint=='OS')&(ph.model=='M2_multivariable_A')&(ph.term=='stage_III')].p.iloc[0]:.3f})")
+add("ph_alt_txt", "병기로 층화한 모형에서도 HR은 0.97(0.75–1.27)", "stage3_cox_results.csv", f"병기로 층화한 모형에서도 HR은 {pa.HR:.2f}({pa.CI_lo:.2f}–{pa.CI_hi:.2f})")
+cann = pd.read_csv("results/scrna/stage5_cell_annotation.csv.gz")
+c20p = cann[cann.leiden_r1.astype(str) == "20"].patient.value_counts()
+top2 = c20p.iloc[:2]
+add("c20_patients", "분열 상피 군집 347세포 중 319개(91.9%)는 P3(236개)와 P4(83개)에서 나왔다", "results/scrna/stage5_cell_annotation.csv.gz (leiden_r1 = 20)",
+    f"분열 상피 군집 {c20p.sum()}세포 중 {top2.sum()}개({100*top2.sum()/c20p.sum():.1f}%)는 {top2.index[0].replace('Patient','P')}({top2.iloc[0]}개)와 {top2.index[1].replace('Patient','P')}({top2.iloc[1]}개)에서 나왔다")
+add("c20_lim", "분열 상피 세포는 주로 2명에게서 나왔다", "results/scrna/stage5_cell_annotation.csv.gz", f"분열 상피 세포는 주로 {len(top2)}명에게서 나왔다" if top2.sum() / c20p.sum() > 0.8 else "2명 비중 80% 이하")
+add("neg_zero", "음수 값(168,626개 원소)은 0으로", "stage4_summary.json", f"음수 값({s4['negative_values_set_to_0']:,}개 원소)은 0으로")
+
 out = pd.DataFrame(rows)
-out["in_manuscript"] = out.written_in_manuscript.apply(lambda s: s in MS)
+SUPP = open("reports/supplementary.md", encoding="utf-8").read()
+out["in_manuscript"] = [ (s in MS) if i != "cont_thr_counts" else ("1 SD당 ≥ 0.5" in SUPP) for i, s in zip(out.id, out.written_in_manuscript)]
 out["matches_results"] = out.written_in_manuscript == out.from_results
 out["verdict"] = np.where(out.in_manuscript & out.matches_results, "일치", np.where(~out.in_manuscript, "원고에서 문자열 못 찾음", "불일치"))
 out.to_csv("reports/manuscript_number_check.csv", index=False)

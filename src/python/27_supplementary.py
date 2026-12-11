@@ -46,7 +46,7 @@ pw = pd.read_csv(f"{T}/rq1_pairwise_main.csv")
 s1b = pd.DataFrame({"비교 (뒤 − 앞)": [f"{LAB[a]} vs {LAB[b]}" for a, b in zip(pw.group1, pw.group2)],
                     "Dunn z": [neg(f"{z:.2f}") for z in pw.z], "p (BH)": [sci(p) for p in pw.p_BH],
                     "중앙값 차이 (95% 부트스트랩 CI)": [neg(f"{m:.3f} ({l:.3f}, {h:.3f})") for m, l, h in zip(pw.median_diff_group2_minus_group1, pw.boot95_lo, pw.boot95_hi)]})
-L.append("**Supplementary Table S1. 아형별 mRNAsi 기술통계와 쌍별 비교.** 분자아형이 알려진 506명. Kruskal–Wallis 뒤 Dunn 검정(Benjamini–Hochberg 보정).\n")
+L.append("**Supplementary Table S1. 아형별 mRNAsi 기술통계와 쌍별 비교.** 분자아형이 알려진 506명. Kruskal–Wallis 뒤 Dunn 검정(Benjamini–Hochberg 보정). Dunn z는 앞 − 뒤, 중앙값 차이는 뒤 − 앞 기준이다.\n")
 L.append(md(s1a) + "\n"); L.append(md(s1b) + "\n")
 full["S1_descriptives"] = d; full["S1_pairwise"] = pw
 # S2
@@ -66,6 +66,11 @@ L.append(md(s2) + "\n"); full["S2_cox_all_models"] = cf
 cnt = pd.read_csv(f"{T}/stage4_de_counts.csv")
 pur = json.load(open(f"{T}/stage5prep_summary.json"))["purity_vs_main"]["purity"]
 MOD = {"main_group_plus_subtype": "주 모형: 고/저 + 아형 (n = 506)", "sens_group_unadjusted": "민감도: 고/저, 아형 미보정 (n = 506)", "sens_continuous_plus_subtype": "민감도: 연속형 mRNAsi(1 SD) + 아형 (n = 506)"}
+# 캡션 기준(이분형 |log2FC| ≥ 1, 연속형 1 SD당 ≥ 0.5)으로 다시 센 개수가 결과 표와 같은지 확인
+for m, thr in [("main_group_plus_subtype", 1.0), ("sens_group_unadjusted", 1.0), ("sens_continuous_plus_subtype", 0.5)]:
+    _d = pd.read_csv(f"{T}/stage4_de_{m}.csv")
+    _u = int(((_d["adj.P.Val"] < 0.05) & (_d.logFC >= thr)).sum()); _w = int(((_d["adj.P.Val"] < 0.05) & (_d.logFC <= -thr)).sum())
+    r = cnt[cnt.model == m].iloc[0]; assert (_u, _w) == (int(r.sig_up), int(r.sig_down)), (m, _u, _w)
 s3a = pd.DataFrame({"모형": cnt.model.map(MOD), "검정 유전자": [f"{v:,}" for v in cnt.tested], "FDR < 0.05": [f"{v:,}" for v in cnt["FDR_lt_0.05"]],
                     "상향*": cnt.sig_up, "하향*": [f"{v:,}" for v in cnt.sig_down]})
 s3a.loc[len(s3a)] = ["민감도: 주 모형 + ABSOLUTE 순도 (n = 501)", "16,775", f"{pur['FDR05']:,}", pur["up"], pur["down"]]
@@ -74,7 +79,7 @@ sig = de[de.direction != "ns"].copy()
 top = pd.concat([sig[sig.direction == "up"].sort_values("logFC", ascending=False), sig[sig.direction == "down"].sort_values("logFC").head(20)])
 s3b = pd.DataFrame({"유전자": [f"*{g}*" for g in top.Hugo_Symbol], "방향": top.direction.map({"up": "상향", "down": "하향"}),
                     "log2FC": [neg(f"{v:.2f}") for v in top.logFC], "평균 발현": [f"{v:.2f}" for v in top.AveExpr], "moderated t": [neg(f"{v:.2f}") for v in top.t], "FDR": [sci(p) for p in top["adj.P.Val"]]})
-L.append("**Supplementary Table S3. 차등발현 전체 결과(주 모형, 민감도 모형, 순도 보정 모형).** (위) 모형별 유의 유전자 수. *상향·하향은 FDR < 0.05이면서 |log2FC| ≥ 1(연속형 모형은 1 SD당 ≥ 1). (아래) 주 모형의 유의 상향 유전자 전체(4개)와 log2FC가 가장 낮은 하향 유전자 20개. 네 모형의 전체 유전자별 결과(16,775행)는 별도 파일(시트 S3).\n")
+L.append("**Supplementary Table S3. 차등발현 전체 결과(주 모형, 민감도 모형, 순도 보정 모형).** (위) 모형별 유의 유전자 수. *상향·하향은 FDR < 0.05이면서 |log2FC| ≥ 1(연속형 모형은 1 SD당 ≥ 0.5). (아래) 주 모형의 유의 상향 유전자 전체(4개)와 log2FC가 가장 낮은 하향 유전자 20개. 네 모형의 전체 유전자별 결과(16,775행)는 별도 파일(시트 S3).\n")
 L.append(md(s3a) + "\n"); L.append(md(s3b) + "\n")
 full["S3_main"] = de; full["S3_unadjusted"] = pd.read_csv(f"{T}/stage4_de_sens_group_unadjusted.csv")
 full["S3_continuous"] = pd.read_csv(f"{T}/stage4_de_sens_continuous_plus_subtype.csv"); full["S3_purity"] = pd.read_csv(f"{T}/stage5prep_de_sens_purity_adjusted.csv")
